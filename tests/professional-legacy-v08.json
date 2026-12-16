@@ -1,0 +1,5101 @@
+{
+  "school": "lakeside",
+  "undergrad": null,
+  "version": 1,
+  "name": "Alex",
+  "seed": 17,
+  "rng": 4239290145,
+  "q": 5,
+  "route": "ib",
+  "bg": "college",
+  "firm": "meridian",
+  "rank": 1,
+  "tenure": 5,
+  "ap": 7,
+  "stress": 55.39999999999993,
+  "health": 98,
+  "trust": 85,
+  "rep": 49,
+  "network": 59,
+  "cash": 209.68,
+  "skills": {
+    "markets": 3,
+    "valuation": 10,
+    "quant": 1,
+    "risk": 1,
+    "deal": 7,
+    "communication": 9
+  },
+  "performance": 6.84,
+  "yearPerf": [
+    3.96
+  ],
+  "annual": [
+    {
+      "q": 4,
+      "bonus": 79.35,
+      "rating": 8.94,
+      "firmFactor": 0.95,
+      "deskFactor": 1
+    }
+  ],
+  "projects": [
+    {
+      "id": 6,
+      "type": "ma",
+      "route": "ib",
+      "stage": 2,
+      "progress": 0,
+      "quality": 100,
+      "edge": 1,
+      "effort": 2,
+      "start": 4,
+      "review": false,
+      "solo": false,
+      "partner": "npc25",
+      "contributors": {
+        "npc25": 4
+      },
+      "commercial": "standard",
+      "designLocked": true
+    }
+  ],
+  "completed": [
+    {
+      "q": 2,
+      "route": "ib",
+      "type": "ma",
+      "result": "success",
+      "quality": 100,
+      "value": 1.87,
+      "contributors": [
+        {
+          "id": "npc25",
+          "actions": 6
+        }
+      ],
+      "design": "standard",
+      "commercial": "standard"
+    },
+    {
+      "q": 4,
+      "route": "ib",
+      "type": "ma",
+      "result": "success",
+      "quality": 100,
+      "value": 0.87,
+      "contributors": [
+        {
+          "id": "npc25",
+          "actions": 6
+        }
+      ],
+      "design": "standard",
+      "commercial": "standard"
+    }
+  ],
+  "strategies": [],
+  "holdings": [],
+  "offers": [],
+  "applications": [],
+  "events": [
+    {
+      "id": 7,
+      "type": "mentor",
+      "resolved": false
+    }
+  ],
+  "log": [
+    {
+      "q": 5,
+      "en": "Issuer Aster Software: transaction research documented.",
+      "zh": "Aster Software：已记录交易分析。",
+      "kind": "info"
+    },
+    {
+      "q": 5,
+      "en": "Ethan Patel moved from Cedar Advisory to Meridian Securities.",
+      "zh": "Ethan Patel 从 Cedar Advisory 跳槽至 Meridian Securities。",
+      "kind": "info"
+    },
+    {
+      "q": 4,
+      "en": "Started Sell-side M&A mandate.",
+      "zh": "启动项目：卖方并购顾问。",
+      "kind": "info"
+    },
+    {
+      "q": 4,
+      "en": "Mastered Restructuring & distress.",
+      "zh": "掌握重组与财务困境。",
+      "kind": "good"
+    },
+    {
+      "q": 4,
+      "en": "Took time off",
+      "zh": "安排休息",
+      "kind": "info"
+    },
+    {
+      "q": 4,
+      "en": "Annual promotion review: strengthen skills, results, reputation or trust.",
+      "zh": "年度晋升评审：需进一步提高技能、业绩、声望或信任度。",
+      "kind": "info"
+    },
+    {
+      "q": 4,
+      "en": "Annual bonus: $79.4k before simulated tax.",
+      "zh": "年度奖金：$79.4k（模拟税前）。",
+      "kind": "good"
+    },
+    {
+      "q": 4,
+      "en": "Sell-side M&A mandate: approved / closed.",
+      "zh": "卖方并购顾问：获批 / 完成。",
+      "kind": "good"
+    },
+    {
+      "q": 3,
+      "en": "Submitted: Comparable company analysis.",
+      "zh": "已提交：可比公司估值。",
+      "kind": "info"
+    },
+    {
+      "q": 3,
+      "en": "Submitted: Management presentation.",
+      "zh": "已提交：管理层推介材料。",
+      "kind": "info"
+    },
+    {
+      "q": 3,
+      "en": "Project submitted for review next quarter.",
+      "zh": "项目提交审核，下一季度公布结果。",
+      "kind": "info"
+    },
+    {
+      "q": 3,
+      "en": "Mastered Capital structure.",
+      "zh": "掌握资本结构。",
+      "kind": "good"
+    },
+    {
+      "q": 3,
+      "en": "Took time off",
+      "zh": "安排休息",
+      "kind": "info"
+    },
+    {
+      "q": 2,
+      "en": "Started Sell-side M&A mandate.",
+      "zh": "启动项目：卖方并购顾问。",
+      "kind": "info"
+    },
+    {
+      "q": 2,
+      "en": "Industry networking",
+      "zh": "拓展行业人脉",
+      "kind": "info"
+    },
+    {
+      "q": 2,
+      "en": "Mastered Negotiation & mandates.",
+      "zh": "掌握谈判与项目授权。",
+      "kind": "good"
+    },
+    {
+      "q": 2,
+      "en": "Took time off",
+      "zh": "安排休息",
+      "kind": "info"
+    },
+    {
+      "q": 2,
+      "en": "Hannah Lee moved from Cedar Advisory to Meridian Securities.",
+      "zh": "Hannah Lee 从 Cedar Advisory 跳槽至 Meridian Securities。",
+      "kind": "info"
+    },
+    {
+      "q": 2,
+      "en": "Sell-side M&A mandate: approved / closed.",
+      "zh": "卖方并购顾问：获批 / 完成。",
+      "kind": "good"
+    },
+    {
+      "q": 1,
+      "en": "Submitted: Buyer universe mapping.",
+      "zh": "已提交：潜在买方筛选。",
+      "kind": "info"
+    },
+    {
+      "q": 1,
+      "en": "Submitted: Comparable company analysis.",
+      "zh": "已提交：可比公司估值。",
+      "kind": "info"
+    },
+    {
+      "q": 1,
+      "en": "Project submitted for review next quarter.",
+      "zh": "项目提交审核，下一季度公布结果。",
+      "kind": "info"
+    },
+    {
+      "q": 1,
+      "en": "Industry networking",
+      "zh": "拓展行业人脉",
+      "kind": "info"
+    },
+    {
+      "q": 1,
+      "en": "Mastered Credit analysis.",
+      "zh": "掌握信用分析。",
+      "kind": "good"
+    },
+    {
+      "q": 0,
+      "en": "Started Sell-side M&A mandate.",
+      "zh": "启动项目：卖方并购顾问。",
+      "kind": "info"
+    },
+    {
+      "q": 0,
+      "en": "Industry networking",
+      "zh": "拓展行业人脉",
+      "kind": "info"
+    },
+    {
+      "q": 0,
+      "en": "Client / manager briefing",
+      "zh": "客户 / 上级沟通",
+      "kind": "info"
+    },
+    {
+      "q": 0,
+      "en": "Mastered Due diligence.",
+      "zh": "掌握尽职调查。",
+      "kind": "good"
+    },
+    {
+      "q": 0,
+      "en": "Welcome to Meridian Securities. Your new role starts now.",
+      "zh": "欢迎加入 Meridian Securities。你的新职位正式开始。",
+      "kind": "good"
+    },
+    {
+      "q": 0,
+      "en": "Academic background: Lakeside School of Business.",
+      "zh": "毕业院校：Lakeside School of Business。",
+      "kind": "info"
+    }
+  ],
+  "history": [
+    {
+      "q": 1,
+      "regime": "steady",
+      "indices": [
+        100.87,
+        102.43,
+        100.85,
+        97.25,
+        96.33
+      ],
+      "returns": [
+        0.87,
+        2.43,
+        0.85,
+        -2.75,
+        -3.67
+      ],
+      "benchmark": -0.34,
+      "peer": -0.42,
+      "rate": 3.48,
+      "inflation": 2.31,
+      "growth": 2.85,
+      "vol": 14.38,
+      "return": null,
+      "alpha": null,
+      "flow": null,
+      "score": 2.62,
+      "cash": 75.95,
+      "mandate": 59,
+      "fundCapital": 137,
+      "rank": 1,
+      "route": "ib"
+    },
+    {
+      "q": 2,
+      "regime": "steady",
+      "indices": [
+        101.7,
+        103.54,
+        101.96,
+        97.29,
+        98.7
+      ],
+      "returns": [
+        0.82,
+        1.08,
+        1.1,
+        0.04,
+        2.46
+      ],
+      "benchmark": 0.71,
+      "peer": 0.88,
+      "rate": 3.29,
+      "inflation": 2.89,
+      "growth": 1.41,
+      "vol": 12.54,
+      "return": null,
+      "alpha": null,
+      "flow": null,
+      "score": 15.74,
+      "cash": 94.9,
+      "mandate": 59,
+      "fundCapital": 137,
+      "rank": 1,
+      "route": "ib"
+    },
+    {
+      "q": 3,
+      "regime": "recession",
+      "indices": [
+        102.39,
+        105.25,
+        100.49,
+        89.01,
+        94.05
+      ],
+      "returns": [
+        0.68,
+        1.65,
+        -1.44,
+        -8.51,
+        -4.71
+      ],
+      "benchmark": -3.29,
+      "peer": -3.98,
+      "rate": 2.72,
+      "inflation": 3.01,
+      "growth": -0.1,
+      "vol": 23.45,
+      "return": null,
+      "alpha": null,
+      "flow": null,
+      "score": 2.3,
+      "cash": 113.85,
+      "mandate": 59,
+      "fundCapital": 137,
+      "rank": 1,
+      "route": "ib"
+    },
+    {
+      "q": 4,
+      "regime": "recession",
+      "indices": [
+        103.14,
+        105.12,
+        99.5,
+        93.91,
+        97.89
+      ],
+      "returns": [
+        0.73,
+        -0.12,
+        -0.99,
+        5.51,
+        4.08
+      ],
+      "benchmark": 2.3,
+      "peer": 2.73,
+      "rate": 2.92,
+      "inflation": 2.5,
+      "growth": -1.4,
+      "vol": 22.09,
+      "return": null,
+      "alpha": null,
+      "flow": null,
+      "score": 15.1,
+      "cash": 190.73,
+      "mandate": 59,
+      "fundCapital": 137,
+      "rank": 1,
+      "route": "ib"
+    },
+    {
+      "q": 5,
+      "regime": "steady",
+      "indices": [
+        103.9,
+        107.83,
+        99.01,
+        94.36,
+        99.01
+      ],
+      "returns": [
+        0.74,
+        2.58,
+        -0.49,
+        0.48,
+        1.14
+      ],
+      "benchmark": 1.02,
+      "peer": 1.27,
+      "rate": 2.96,
+      "inflation": 2.32,
+      "growth": 1.2,
+      "vol": 19.61,
+      "return": null,
+      "alpha": null,
+      "flow": null,
+      "score": 3.96,
+      "cash": 209.68,
+      "mandate": 59,
+      "fundCapital": 137,
+      "rank": 1,
+      "route": "ib"
+    }
+  ],
+  "employment": [
+    {
+      "q": 0,
+      "route": "ib",
+      "firm": "meridian",
+      "rank": 1,
+      "department": "ma"
+    }
+  ],
+  "mandate": 59,
+  "fundCapital": 137,
+  "firmRevenue": 2.74,
+  "careerScore": 39.72,
+  "weights": [
+    10,
+    25,
+    15,
+    40,
+    10
+  ],
+  "market": {
+    "regime": "steady",
+    "growth": 1.2,
+    "inflation": 2.32,
+    "rate": 2.96,
+    "vol": 19.61,
+    "returns": [
+      0.74,
+      2.58,
+      -0.49,
+      0.48,
+      1.14
+    ],
+    "indices": [
+      103.9,
+      107.83,
+      99.01,
+      94.36,
+      99.01
+    ],
+    "crowding": 11.8,
+    "peer": 1.27,
+    "benchmark": 1.02
+  },
+  "last": {
+    "q": 5,
+    "regime": "steady",
+    "return": null,
+    "alpha": null,
+    "flow": null,
+    "score": 3.96,
+    "salary": 44.05,
+    "bonus": 0,
+    "living": 13.2
+  },
+  "work": 1,
+  "rest": 0,
+  "compliance": 0,
+  "ended": false,
+  "nextId": 8,
+  "scenario": "career",
+  "horizon": 20,
+  "goal": "promotion",
+  "plan": "balanced",
+  "credentials": [],
+  "firstHorizon": 20,
+  "checkpoints": [],
+  "lastBatch": null,
+  "profile": {
+    "graduateSubject": "",
+    "masterSubject": "",
+    "major": "finance",
+    "master": "",
+    "masterSchool": "lakeside",
+    "prior": "meridian",
+    "priorDept": "ma",
+    "internDepts": [
+      "",
+      ""
+    ],
+    "years": 2,
+    "interns": [
+      "",
+      ""
+    ],
+    "talents": {
+      "markets": 0,
+      "valuation": 3,
+      "quant": 0,
+      "risk": 0,
+      "deal": 2,
+      "communication": 3
+    },
+    "undergrad": "lakeside",
+    "cost": {
+      "education": 0,
+      "master": 0,
+      "work": 4,
+      "internship": 0,
+      "talent": 8
+    },
+    "spent": 12,
+    "remaining": 8,
+    "legacy": false,
+    "age": 24,
+    "initial": {
+      "skills": {
+        "markets": 3,
+        "valuation": 9,
+        "quant": 1,
+        "risk": 1,
+        "deal": 5,
+        "communication": 8
+      },
+      "network": 31,
+      "rep": 21,
+      "cash": 57,
+      "rank": 1,
+      "route": "ib",
+      "firm": "meridian",
+      "fit": 81.08333333333334
+    }
+  },
+  "department": {
+    "id": "ma",
+    "history": [
+      {
+        "q": 1,
+        "id": "ma",
+        "firm": "meridian",
+        "results": [],
+        "score": 0
+      },
+      {
+        "q": 2,
+        "id": "ma",
+        "firm": "meridian",
+        "results": [
+          {
+            "id": "ma-0",
+            "mode": "deep",
+            "expected": 96,
+            "context": {
+              "issuer": "cobalt",
+              "material": false,
+              "modifier": 0
+            },
+            "quality": 94.21,
+            "pass": true,
+            "impact": 5,
+            "effect": "delivery"
+          },
+          {
+            "id": "ma-1",
+            "mode": "standard",
+            "expected": 61.9,
+            "context": {
+              "issuer": "dawn",
+              "material": false,
+              "modifier": 0
+            },
+            "quality": 63.58,
+            "pass": true,
+            "impact": 3,
+            "effect": "delivery"
+          }
+        ],
+        "score": 8
+      },
+      {
+        "q": 3,
+        "id": "ma",
+        "firm": "meridian",
+        "results": [],
+        "score": 0
+      },
+      {
+        "q": 4,
+        "id": "ma",
+        "firm": "meridian",
+        "results": [
+          {
+            "id": "ma-2",
+            "mode": "deep",
+            "expected": 88,
+            "context": {
+              "issuer": "glint",
+              "material": false,
+              "modifier": 0
+            },
+            "quality": 90.51,
+            "pass": true,
+            "impact": 5,
+            "effect": "delivery"
+          },
+          {
+            "id": "ma-0",
+            "mode": "standard",
+            "expected": 86,
+            "context": {
+              "issuer": "ever",
+              "material": false,
+              "modifier": 0
+            },
+            "quality": 74.19,
+            "pass": true,
+            "impact": 3,
+            "effect": "delivery"
+          }
+        ],
+        "score": 8
+      },
+      {
+        "q": 5,
+        "id": "ma",
+        "firm": "meridian",
+        "results": [],
+        "score": 0
+      }
+    ],
+    "pending": [],
+    "reviews": [],
+    "startQ": 0,
+    "transfer": null
+  },
+  "knowledge": [
+    "returns",
+    "bond",
+    "accounting",
+    "presentation",
+    "dcf",
+    "diligence",
+    "creditRisk",
+    "negotiation",
+    "capitalStructure",
+    "restructuring"
+  ],
+  "entryRecruitment": null,
+  "world": {
+    "version": 1,
+    "startQ": 0,
+    "rng": 69379947,
+    "autoTeam": true,
+    "people": [
+      {
+        "id": "npc01",
+        "name": "Alexis Chen",
+        "firm": "north",
+        "rank": 0,
+        "school": "capital",
+        "degree": "mba",
+        "specialty": "risk",
+        "expertise": {
+          "markets": 3,
+          "valuation": 5,
+          "quant": 2,
+          "risk": 6,
+          "deal": 5,
+          "communication": 2
+        },
+        "age": 24,
+        "tenure": 5,
+        "experience": 5,
+        "performance": 1.3,
+        "ambition": 0.86,
+        "relationship": 8,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "north",
+            "rank": 0
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc02",
+        "name": "Jordan Reyes",
+        "firm": "north",
+        "rank": 1,
+        "school": "atlantic",
+        "degree": "college",
+        "specialty": "communication",
+        "expertise": {
+          "markets": 6,
+          "valuation": 3,
+          "quant": 3,
+          "risk": 4,
+          "deal": 5,
+          "communication": 6
+        },
+        "age": 26,
+        "tenure": 16,
+        "experience": 23,
+        "performance": 0.2,
+        "ambition": 0.85,
+        "relationship": 10,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "north",
+            "rank": 1
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc03",
+        "name": "Maya Wang",
+        "firm": "north",
+        "rank": 1,
+        "school": "metropolitan",
+        "degree": "mfe",
+        "specialty": "quant",
+        "expertise": {
+          "markets": 6,
+          "valuation": 5,
+          "quant": 7,
+          "risk": 6,
+          "deal": 3,
+          "communication": 5
+        },
+        "age": 27,
+        "tenure": 12,
+        "experience": 19,
+        "performance": 2.8,
+        "ambition": 0.32,
+        "relationship": 11,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "north",
+            "rank": 1
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc04",
+        "name": "Daniel Park",
+        "firm": "north",
+        "rank": 2,
+        "school": "regional",
+        "degree": "mba",
+        "specialty": "markets",
+        "expertise": {
+          "markets": 8,
+          "valuation": 7,
+          "quant": 5,
+          "risk": 7,
+          "deal": 7,
+          "communication": 7
+        },
+        "age": 29,
+        "tenure": 7,
+        "experience": 27,
+        "performance": 8.7,
+        "ambition": 0.64,
+        "relationship": 11,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "north",
+            "rank": 2
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc05",
+        "name": "Sofia Rivera",
+        "firm": "north",
+        "rank": 3,
+        "school": "harbor",
+        "degree": "mba",
+        "specialty": "risk",
+        "expertise": {
+          "markets": 5,
+          "valuation": 8,
+          "quant": 7,
+          "risk": 10,
+          "deal": 7,
+          "communication": 6
+        },
+        "age": 33,
+        "tenure": 5,
+        "experience": 41,
+        "performance": 6.5,
+        "ambition": 0.26,
+        "relationship": 8,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "north",
+            "rank": 3
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc06",
+        "name": "Ethan Sato",
+        "firm": "harbor",
+        "rank": 0,
+        "school": "atlantic",
+        "degree": "mfe",
+        "specialty": "valuation",
+        "expertise": {
+          "markets": 2,
+          "valuation": 6,
+          "quant": 3,
+          "risk": 3,
+          "deal": 3,
+          "communication": 2
+        },
+        "age": 24,
+        "tenure": 5,
+        "experience": 7,
+        "performance": -0.2,
+        "ambition": 0.8,
+        "relationship": 16,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "harbor",
+            "rank": 0
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc07",
+        "name": "Priya Silva",
+        "firm": "harbor",
+        "rank": 1,
+        "school": "northbridge",
+        "degree": "mfe",
+        "specialty": "communication",
+        "expertise": {
+          "markets": 3,
+          "valuation": 6,
+          "quant": 3,
+          "risk": 4,
+          "deal": 4,
+          "communication": 6
+        },
+        "age": 27,
+        "tenure": 10,
+        "experience": 17,
+        "performance": -0.1,
+        "ambition": 0.38,
+        "relationship": 10,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "harbor",
+            "rank": 1
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc08",
+        "name": "Lucas Morgan",
+        "firm": "harbor",
+        "rank": 1,
+        "school": "metropolitan",
+        "degree": "college",
+        "specialty": "valuation",
+        "expertise": {
+          "markets": 3,
+          "valuation": 8,
+          "quant": 3,
+          "risk": 3,
+          "deal": 5,
+          "communication": 3
+        },
+        "age": 25,
+        "tenure": 9,
+        "experience": 17,
+        "performance": 1.9,
+        "ambition": 0.59,
+        "relationship": 8,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "harbor",
+            "rank": 1
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc09",
+        "name": "Hannah Kim",
+        "firm": "harbor",
+        "rank": 2,
+        "school": "capital",
+        "degree": "mba",
+        "specialty": "communication",
+        "expertise": {
+          "markets": 4,
+          "valuation": 7,
+          "quant": 6,
+          "risk": 6,
+          "deal": 5,
+          "communication": 7
+        },
+        "age": 29,
+        "tenure": 7,
+        "experience": 27,
+        "performance": 5.6,
+        "ambition": 0.95,
+        "relationship": 11,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "harbor",
+            "rank": 2
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc10",
+        "name": "Noah Singh",
+        "firm": "harbor",
+        "rank": 3,
+        "school": "capital",
+        "degree": "mba",
+        "specialty": "communication",
+        "expertise": {
+          "markets": 7,
+          "valuation": 7,
+          "quant": 6,
+          "risk": 5,
+          "deal": 6,
+          "communication": 10
+        },
+        "age": 36,
+        "tenure": 16,
+        "experience": 53,
+        "performance": 2.9,
+        "ambition": 0.47,
+        "relationship": 14,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "harbor",
+            "rank": 3
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc11",
+        "name": "Amira Brooks",
+        "firm": "axis",
+        "rank": 0,
+        "school": "willow",
+        "degree": "mfe",
+        "specialty": "markets",
+        "expertise": {
+          "markets": 6,
+          "valuation": 4,
+          "quant": 2,
+          "risk": 5,
+          "deal": 2,
+          "communication": 4
+        },
+        "age": 25,
+        "tenure": 9,
+        "experience": 11,
+        "performance": 3.1,
+        "ambition": 0.79,
+        "relationship": 12,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "axis",
+            "rank": 0
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc12",
+        "name": "Leo Khan",
+        "firm": "signal",
+        "rank": 1,
+        "school": "harbor",
+        "degree": "mfe",
+        "specialty": "markets",
+        "expertise": {
+          "markets": 8,
+          "valuation": 4,
+          "quant": 6,
+          "risk": 4,
+          "deal": 3,
+          "communication": 5
+        },
+        "age": 28,
+        "tenure": 4,
+        "experience": 22,
+        "performance": 2.2,
+        "ambition": 0.73,
+        "relationship": 13,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "axis",
+            "rank": 1
+          },
+          {
+            "q": 1,
+            "firm": "signal",
+            "rank": 1
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc13",
+        "name": "Isabel Martin",
+        "firm": "axis",
+        "rank": 1,
+        "school": "riverbend",
+        "degree": "msc",
+        "specialty": "quant",
+        "expertise": {
+          "markets": 3,
+          "valuation": 6,
+          "quant": 7,
+          "risk": 5,
+          "deal": 6,
+          "communication": 4
+        },
+        "age": 26,
+        "tenure": 7,
+        "experience": 14,
+        "performance": 3.1,
+        "ambition": 0.82,
+        "relationship": 13,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "axis",
+            "rank": 1
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc14",
+        "name": "Marcus Hughes",
+        "firm": "axis",
+        "rank": 2,
+        "school": "northbridge",
+        "degree": "mfe",
+        "specialty": "markets",
+        "expertise": {
+          "markets": 7,
+          "valuation": 7,
+          "quant": 6,
+          "risk": 6,
+          "deal": 4,
+          "communication": 6
+        },
+        "age": 31,
+        "tenure": 12,
+        "experience": 34,
+        "performance": 2.9,
+        "ambition": 0.51,
+        "relationship": 8,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "axis",
+            "rank": 2
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc15",
+        "name": "Nina Patel",
+        "firm": "axis",
+        "rank": 3,
+        "school": "cedar",
+        "degree": "msc",
+        "specialty": "quant",
+        "expertise": {
+          "markets": 8,
+          "valuation": 5,
+          "quant": 10,
+          "risk": 8,
+          "deal": 8,
+          "communication": 8
+        },
+        "age": 35,
+        "tenure": 14,
+        "experience": 50,
+        "performance": 6.9,
+        "ambition": 0.38,
+        "relationship": 12,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "axis",
+            "rank": 3
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc16",
+        "name": "Oliver Bennett",
+        "firm": "vector",
+        "rank": 0,
+        "school": "crown",
+        "degree": "college",
+        "specialty": "markets",
+        "expertise": {
+          "markets": 6,
+          "valuation": 4,
+          "quant": 2,
+          "risk": 2,
+          "deal": 2,
+          "communication": 5
+        },
+        "age": 23,
+        "tenure": 9,
+        "experience": 9,
+        "performance": 2.1,
+        "ambition": 0.85,
+        "relationship": 13,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "vector",
+            "rank": 0
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc17",
+        "name": "Aisha Santos",
+        "firm": "vector",
+        "rank": 1,
+        "school": "metropolitan",
+        "degree": "mfe",
+        "specialty": "quant",
+        "expertise": {
+          "markets": 5,
+          "valuation": 6,
+          "quant": 7,
+          "risk": 3,
+          "deal": 6,
+          "communication": 6
+        },
+        "age": 26,
+        "tenure": 9,
+        "experience": 16,
+        "performance": 3,
+        "ambition": 0.93,
+        "relationship": 16,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "vector",
+            "rank": 1
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc18",
+        "name": "Sam Lee",
+        "firm": "vector",
+        "rank": 1,
+        "school": "riverbend",
+        "degree": "mfe",
+        "specialty": "risk",
+        "expertise": {
+          "markets": 4,
+          "valuation": 3,
+          "quant": 6,
+          "risk": 6,
+          "deal": 5,
+          "communication": 5
+        },
+        "age": 26,
+        "tenure": 7,
+        "experience": 13,
+        "performance": 3.8,
+        "ambition": 0.26,
+        "relationship": 10,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "vector",
+            "rank": 1
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc19",
+        "name": "Yuki Mitchell",
+        "firm": "vector",
+        "rank": 2,
+        "school": "willow",
+        "degree": "phd",
+        "specialty": "markets",
+        "expertise": {
+          "markets": 7,
+          "valuation": 4,
+          "quant": 4,
+          "risk": 7,
+          "deal": 7,
+          "communication": 6
+        },
+        "age": 33,
+        "tenure": 7,
+        "experience": 27,
+        "performance": 2.9,
+        "ambition": 0.27,
+        "relationship": 9,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "vector",
+            "rank": 2
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc20",
+        "name": "Rafael Nguyen",
+        "firm": "vector",
+        "rank": 3,
+        "school": "northbridge",
+        "degree": "msc",
+        "specialty": "risk",
+        "expertise": {
+          "markets": 5,
+          "valuation": 6,
+          "quant": 5,
+          "risk": 7,
+          "deal": 5,
+          "communication": 8
+        },
+        "age": 33,
+        "tenure": 6,
+        "experience": 44,
+        "performance": 5.4,
+        "ambition": 0.35,
+        "relationship": 15,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "vector",
+            "rank": 3
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc21",
+        "name": "Alexis Singh",
+        "firm": "meridian",
+        "rank": 0,
+        "school": "regional",
+        "degree": "mfe",
+        "specialty": "deal",
+        "expertise": {
+          "markets": 5,
+          "valuation": 3,
+          "quant": 5,
+          "risk": 5,
+          "deal": 7,
+          "communication": 2
+        },
+        "age": 25,
+        "tenure": 9,
+        "experience": 12,
+        "performance": -0.7,
+        "ambition": 0.25,
+        "relationship": 48,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "meridian",
+            "rank": 0
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc22",
+        "name": "Jordan Brooks",
+        "firm": "meridian",
+        "rank": 1,
+        "school": "summit",
+        "degree": "college",
+        "specialty": "communication",
+        "expertise": {
+          "markets": 4,
+          "valuation": 3,
+          "quant": 5,
+          "risk": 5,
+          "deal": 5,
+          "communication": 7
+        },
+        "age": 24,
+        "tenure": 9,
+        "experience": 15,
+        "performance": -0.7,
+        "ambition": 0.62,
+        "relationship": 72,
+        "lastContact": 2,
+        "history": [
+          {
+            "q": 0,
+            "firm": "meridian",
+            "rank": 1
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc23",
+        "name": "Maya Khan",
+        "firm": "meridian",
+        "rank": 1,
+        "school": "summit",
+        "degree": "msc",
+        "specialty": "markets",
+        "expertise": {
+          "markets": 8,
+          "valuation": 4,
+          "quant": 3,
+          "risk": 5,
+          "deal": 3,
+          "communication": 4
+        },
+        "age": 26,
+        "tenure": 5,
+        "experience": 13,
+        "performance": 0.3,
+        "ambition": 0.57,
+        "relationship": 46,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "meridian",
+            "rank": 1
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc24",
+        "name": "Daniel Martin",
+        "firm": "meridian",
+        "rank": 2,
+        "school": "meridian",
+        "degree": "college",
+        "specialty": "communication",
+        "expertise": {
+          "markets": 7,
+          "valuation": 7,
+          "quant": 6,
+          "risk": 4,
+          "deal": 6,
+          "communication": 8
+        },
+        "age": 29,
+        "tenure": 13,
+        "experience": 33,
+        "performance": -0.8,
+        "ambition": 0.66,
+        "relationship": 46,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "meridian",
+            "rank": 2
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc25",
+        "name": "Sofia Hughes",
+        "firm": "meridian",
+        "rank": 3,
+        "school": "harbor",
+        "degree": "msc",
+        "specialty": "communication",
+        "expertise": {
+          "markets": 8,
+          "valuation": 8,
+          "quant": 6,
+          "risk": 6,
+          "deal": 8,
+          "communication": 9
+        },
+        "age": 34,
+        "tenure": 8,
+        "experience": 46,
+        "performance": 10.5,
+        "ambition": 0.74,
+        "relationship": 61,
+        "lastContact": 0,
+        "history": [
+          {
+            "q": 0,
+            "firm": "meridian",
+            "rank": 3
+          }
+        ],
+        "projects": 2
+      },
+      {
+        "id": "npc26",
+        "name": "Ethan Patel",
+        "firm": "meridian",
+        "rank": 0,
+        "school": "summit",
+        "degree": "msc",
+        "specialty": "markets",
+        "expertise": {
+          "markets": 8,
+          "valuation": 5,
+          "quant": 2,
+          "risk": 2,
+          "deal": 2,
+          "communication": 3
+        },
+        "age": 24,
+        "tenure": 0,
+        "experience": 6,
+        "performance": -4.8,
+        "ambition": 0.74,
+        "relationship": 9,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "cedar",
+            "rank": 0
+          },
+          {
+            "q": 5,
+            "firm": "meridian",
+            "rank": 0
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc27",
+        "name": "Priya Bennett",
+        "firm": "cedar",
+        "rank": 1,
+        "school": "prairie",
+        "degree": "mba",
+        "specialty": "deal",
+        "expertise": {
+          "markets": 5,
+          "valuation": 3,
+          "quant": 4,
+          "risk": 5,
+          "deal": 9,
+          "communication": 4
+        },
+        "age": 26,
+        "tenure": 6,
+        "experience": 15,
+        "performance": -0.7,
+        "ambition": 0.67,
+        "relationship": 13,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "cedar",
+            "rank": 1
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc28",
+        "name": "Lucas Santos",
+        "firm": "sterling",
+        "rank": 1,
+        "school": "harbor",
+        "degree": "msc",
+        "specialty": "communication",
+        "expertise": {
+          "markets": 6,
+          "valuation": 5,
+          "quant": 4,
+          "risk": 3,
+          "deal": 6,
+          "communication": 6
+        },
+        "age": 26,
+        "tenure": 4,
+        "experience": 14,
+        "performance": -0.5,
+        "ambition": 0.8,
+        "relationship": 10,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "cedar",
+            "rank": 1
+          },
+          {
+            "q": 1,
+            "firm": "sterling",
+            "rank": 1
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc29",
+        "name": "Hannah Lee",
+        "firm": "meridian",
+        "rank": 2,
+        "school": "willow",
+        "degree": "mba",
+        "specialty": "communication",
+        "expertise": {
+          "markets": 7,
+          "valuation": 5,
+          "quant": 6,
+          "risk": 6,
+          "deal": 7,
+          "communication": 8
+        },
+        "age": 30,
+        "tenure": 3,
+        "experience": 29,
+        "performance": 5.2,
+        "ambition": 0.85,
+        "relationship": 15,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "cedar",
+            "rank": 2
+          },
+          {
+            "q": 2,
+            "firm": "meridian",
+            "rank": 2
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc30",
+        "name": "Noah Mitchell",
+        "firm": "cedar",
+        "rank": 3,
+        "school": "crown",
+        "degree": "mfe",
+        "specialty": "valuation",
+        "expertise": {
+          "markets": 5,
+          "valuation": 7,
+          "quant": 5,
+          "risk": 8,
+          "deal": 5,
+          "communication": 8
+        },
+        "age": 35,
+        "tenure": 14,
+        "experience": 51,
+        "performance": 3.3,
+        "ambition": 0.86,
+        "relationship": 10,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "cedar",
+            "rank": 3
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc31",
+        "name": "Amira Nguyen",
+        "firm": "granite",
+        "rank": 0,
+        "school": "prairie",
+        "degree": "mfe",
+        "specialty": "risk",
+        "expertise": {
+          "markets": 5,
+          "valuation": 3,
+          "quant": 2,
+          "risk": 6,
+          "deal": 3,
+          "communication": 2
+        },
+        "age": 24,
+        "tenure": 5,
+        "experience": 8,
+        "performance": -1.6,
+        "ambition": 0.45,
+        "relationship": 11,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "granite",
+            "rank": 0
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc32",
+        "name": "Leo Chen",
+        "firm": "granite",
+        "rank": 1,
+        "school": "granite",
+        "degree": "mfe",
+        "specialty": "deal",
+        "expertise": {
+          "markets": 4,
+          "valuation": 3,
+          "quant": 6,
+          "risk": 5,
+          "deal": 8,
+          "communication": 6
+        },
+        "age": 26,
+        "tenure": 7,
+        "experience": 14,
+        "performance": 2.3,
+        "ambition": 0.83,
+        "relationship": 8,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "granite",
+            "rank": 1
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc33",
+        "name": "Isabel Reyes",
+        "firm": "oak",
+        "rank": 1,
+        "school": "redwood",
+        "degree": "msc",
+        "specialty": "deal",
+        "expertise": {
+          "markets": 4,
+          "valuation": 4,
+          "quant": 4,
+          "risk": 4,
+          "deal": 8,
+          "communication": 5
+        },
+        "age": 27,
+        "tenure": 4,
+        "experience": 20,
+        "performance": -0.1,
+        "ambition": 0.44,
+        "relationship": 16,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "granite",
+            "rank": 1
+          },
+          {
+            "q": 1,
+            "firm": "oak",
+            "rank": 1
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc34",
+        "name": "Marcus Wang",
+        "firm": "granite",
+        "rank": 2,
+        "school": "harbor",
+        "degree": "college",
+        "specialty": "deal",
+        "expertise": {
+          "markets": 7,
+          "valuation": 6,
+          "quant": 6,
+          "risk": 7,
+          "deal": 8,
+          "communication": 4
+        },
+        "age": 28,
+        "tenure": 12,
+        "experience": 32,
+        "performance": 6.2,
+        "ambition": 0.45,
+        "relationship": 9,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "granite",
+            "rank": 2
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc35",
+        "name": "Nina Park",
+        "firm": "granite",
+        "rank": 3,
+        "school": "capital",
+        "degree": "mba",
+        "specialty": "valuation",
+        "expertise": {
+          "markets": 5,
+          "valuation": 10,
+          "quant": 8,
+          "risk": 7,
+          "deal": 7,
+          "communication": 5
+        },
+        "age": 33,
+        "tenure": 7,
+        "experience": 43,
+        "performance": 1.3,
+        "ambition": 0.75,
+        "relationship": 10,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "granite",
+            "rank": 3
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc36",
+        "name": "Oliver Rivera",
+        "firm": "oak",
+        "rank": 0,
+        "school": "capital",
+        "degree": "mfe",
+        "specialty": "deal",
+        "expertise": {
+          "markets": 2,
+          "valuation": 5,
+          "quant": 4,
+          "risk": 5,
+          "deal": 10,
+          "communication": 4
+        },
+        "age": 25,
+        "tenure": 7,
+        "experience": 10,
+        "performance": 2.4,
+        "ambition": 0.32,
+        "relationship": 8,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "oak",
+            "rank": 0
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc37",
+        "name": "Aisha Sato",
+        "firm": "oak",
+        "rank": 1,
+        "school": "crown",
+        "degree": "college",
+        "specialty": "valuation",
+        "expertise": {
+          "markets": 4,
+          "valuation": 8,
+          "quant": 4,
+          "risk": 3,
+          "deal": 4,
+          "communication": 3
+        },
+        "age": 24,
+        "tenure": 6,
+        "experience": 14,
+        "performance": 0.1,
+        "ambition": 0.48,
+        "relationship": 12,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "oak",
+            "rank": 1
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc38",
+        "name": "Sam Silva",
+        "firm": "oak",
+        "rank": 1,
+        "school": "capital",
+        "degree": "mba",
+        "specialty": "deal",
+        "expertise": {
+          "markets": 3,
+          "valuation": 6,
+          "quant": 5,
+          "risk": 5,
+          "deal": 8,
+          "communication": 5
+        },
+        "age": 26,
+        "tenure": 5,
+        "experience": 13,
+        "performance": 1.5,
+        "ambition": 0.51,
+        "relationship": 14,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "oak",
+            "rank": 1
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc39",
+        "name": "Yuki Morgan",
+        "firm": "oak",
+        "rank": 2,
+        "school": "northbridge",
+        "degree": "mfe",
+        "specialty": "deal",
+        "expertise": {
+          "markets": 5,
+          "valuation": 5,
+          "quant": 6,
+          "risk": 7,
+          "deal": 10,
+          "communication": 5
+        },
+        "age": 30,
+        "tenure": 9,
+        "experience": 32,
+        "performance": 4.6,
+        "ambition": 0.66,
+        "relationship": 10,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "oak",
+            "rank": 2
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc40",
+        "name": "Rafael Kim",
+        "firm": "oak",
+        "rank": 3,
+        "school": "regional",
+        "degree": "mfe",
+        "specialty": "risk",
+        "expertise": {
+          "markets": 7,
+          "valuation": 7,
+          "quant": 5,
+          "risk": 10,
+          "deal": 8,
+          "communication": 5
+        },
+        "age": 35,
+        "tenure": 15,
+        "experience": 52,
+        "performance": 4.6,
+        "ambition": 0.26,
+        "relationship": 11,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "oak",
+            "rank": 3
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc41",
+        "name": "Alexis Mitchell",
+        "firm": "atlas",
+        "rank": 0,
+        "school": "regional",
+        "degree": "msc",
+        "specialty": "quant",
+        "expertise": {
+          "markets": 4,
+          "valuation": 3,
+          "quant": 8,
+          "risk": 2,
+          "deal": 2,
+          "communication": 5
+        },
+        "age": 24,
+        "tenure": 8,
+        "experience": 8,
+        "performance": 2.4,
+        "ambition": 0.63,
+        "relationship": 10,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "atlas",
+            "rank": 0
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc42",
+        "name": "Jordan Nguyen",
+        "firm": "atlas",
+        "rank": 1,
+        "school": "willow",
+        "degree": "mfe",
+        "specialty": "risk",
+        "expertise": {
+          "markets": 5,
+          "valuation": 5,
+          "quant": 4,
+          "risk": 8,
+          "deal": 6,
+          "communication": 3
+        },
+        "age": 28,
+        "tenure": 16,
+        "experience": 23,
+        "performance": 4.3,
+        "ambition": 0.44,
+        "relationship": 8,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "atlas",
+            "rank": 1
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc43",
+        "name": "Maya Chen",
+        "firm": "atlas",
+        "rank": 1,
+        "school": "cedar",
+        "degree": "college",
+        "specialty": "risk",
+        "expertise": {
+          "markets": 6,
+          "valuation": 5,
+          "quant": 4,
+          "risk": 10,
+          "deal": 3,
+          "communication": 3
+        },
+        "age": 25,
+        "tenure": 10,
+        "experience": 17,
+        "performance": 6.3,
+        "ambition": 0.64,
+        "relationship": 14,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "atlas",
+            "rank": 1
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc44",
+        "name": "Daniel Reyes",
+        "firm": "atlas",
+        "rank": 2,
+        "school": "crown",
+        "degree": "mba",
+        "specialty": "risk",
+        "expertise": {
+          "markets": 6,
+          "valuation": 7,
+          "quant": 6,
+          "risk": 9,
+          "deal": 4,
+          "communication": 5
+        },
+        "age": 30,
+        "tenure": 7,
+        "experience": 29,
+        "performance": 6.6,
+        "ambition": 0.47,
+        "relationship": 15,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "atlas",
+            "rank": 2
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc45",
+        "name": "Sofia Wang",
+        "firm": "atlas",
+        "rank": 3,
+        "school": "cedar",
+        "degree": "msc",
+        "specialty": "markets",
+        "expertise": {
+          "markets": 10,
+          "valuation": 6,
+          "quant": 8,
+          "risk": 8,
+          "deal": 5,
+          "communication": 5
+        },
+        "age": 34,
+        "tenure": 8,
+        "experience": 47,
+        "performance": 7.5,
+        "ambition": 0.7,
+        "relationship": 10,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "atlas",
+            "rank": 3
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc46",
+        "name": "Ethan Park",
+        "firm": "silver",
+        "rank": 0,
+        "school": "harbor",
+        "degree": "college",
+        "specialty": "quant",
+        "expertise": {
+          "markets": 4,
+          "valuation": 2,
+          "quant": 6,
+          "risk": 3,
+          "deal": 4,
+          "communication": 5
+        },
+        "age": 22,
+        "tenure": 7,
+        "experience": 8,
+        "performance": 4.7,
+        "ambition": 0.35,
+        "relationship": 9,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "silver",
+            "rank": 0
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc47",
+        "name": "Priya Rivera",
+        "firm": "silver",
+        "rank": 1,
+        "school": "willow",
+        "degree": "mba",
+        "specialty": "valuation",
+        "expertise": {
+          "markets": 5,
+          "valuation": 7,
+          "quant": 5,
+          "risk": 3,
+          "deal": 3,
+          "communication": 6
+        },
+        "age": 26,
+        "tenure": 7,
+        "experience": 16,
+        "performance": 4.7,
+        "ambition": 0.89,
+        "relationship": 15,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "silver",
+            "rank": 1
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc48",
+        "name": "Lucas Sato",
+        "firm": "silver",
+        "rank": 1,
+        "school": "crown",
+        "degree": "mfe",
+        "specialty": "quant",
+        "expertise": {
+          "markets": 6,
+          "valuation": 3,
+          "quant": 10,
+          "risk": 6,
+          "deal": 4,
+          "communication": 4
+        },
+        "age": 28,
+        "tenure": 16,
+        "experience": 23,
+        "performance": 0.4,
+        "ambition": 0.66,
+        "relationship": 11,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "silver",
+            "rank": 1
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc49",
+        "name": "Hannah Silva",
+        "firm": "silver",
+        "rank": 2,
+        "school": "willow",
+        "degree": "mba",
+        "specialty": "communication",
+        "expertise": {
+          "markets": 7,
+          "valuation": 4,
+          "quant": 7,
+          "risk": 4,
+          "deal": 5,
+          "communication": 10
+        },
+        "age": 30,
+        "tenure": 9,
+        "experience": 30,
+        "performance": 7.6,
+        "ambition": 0.65,
+        "relationship": 16,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "silver",
+            "rank": 2
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc50",
+        "name": "Noah Morgan",
+        "firm": "silver",
+        "rank": 3,
+        "school": "metropolitan",
+        "degree": "college",
+        "specialty": "quant",
+        "expertise": {
+          "markets": 7,
+          "valuation": 5,
+          "quant": 9,
+          "risk": 5,
+          "deal": 7,
+          "communication": 7
+        },
+        "age": 32,
+        "tenure": 8,
+        "experience": 45,
+        "performance": 0.1,
+        "ambition": 0.59,
+        "relationship": 12,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "silver",
+            "rank": 3
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc51",
+        "name": "Amira Kim",
+        "firm": "vector",
+        "rank": 0,
+        "school": "regional",
+        "degree": "mfe",
+        "specialty": "risk",
+        "expertise": {
+          "markets": 3,
+          "valuation": 4,
+          "quant": 2,
+          "risk": 6,
+          "deal": 5,
+          "communication": 4
+        },
+        "age": 24,
+        "tenure": 1,
+        "experience": 7,
+        "performance": -0.6,
+        "ambition": 0.84,
+        "relationship": 10,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "kepler",
+            "rank": 0
+          },
+          {
+            "q": 4,
+            "firm": "vector",
+            "rank": 0
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc52",
+        "name": "Leo Singh",
+        "firm": "kepler",
+        "rank": 1,
+        "school": "lakeside",
+        "degree": "mfe",
+        "specialty": "risk",
+        "expertise": {
+          "markets": 5,
+          "valuation": 6,
+          "quant": 5,
+          "risk": 7,
+          "deal": 4,
+          "communication": 3
+        },
+        "age": 27,
+        "tenure": 10,
+        "experience": 18,
+        "performance": 2.8,
+        "ambition": 0.66,
+        "relationship": 30,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "kepler",
+            "rank": 1
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc53",
+        "name": "Isabel Brooks",
+        "firm": "kepler",
+        "rank": 2,
+        "school": "granite",
+        "degree": "phd",
+        "specialty": "quant",
+        "expertise": {
+          "markets": 4,
+          "valuation": 4,
+          "quant": 9,
+          "risk": 4,
+          "deal": 4,
+          "communication": 5
+        },
+        "age": 32,
+        "tenure": 1,
+        "experience": 21,
+        "performance": 1.7,
+        "ambition": 0.61,
+        "relationship": 13,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "kepler",
+            "rank": 1
+          },
+          {
+            "q": 4,
+            "firm": "kepler",
+            "rank": 2
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc54",
+        "name": "Marcus Khan",
+        "firm": "kepler",
+        "rank": 2,
+        "school": "redwood",
+        "degree": "college",
+        "specialty": "risk",
+        "expertise": {
+          "markets": 7,
+          "valuation": 5,
+          "quant": 4,
+          "risk": 9,
+          "deal": 7,
+          "communication": 6
+        },
+        "age": 28,
+        "tenure": 11,
+        "experience": 32,
+        "performance": -0.8,
+        "ambition": 0.71,
+        "relationship": 13,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "kepler",
+            "rank": 2
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc55",
+        "name": "Nina Martin",
+        "firm": "kepler",
+        "rank": 3,
+        "school": "prairie",
+        "degree": "mfe",
+        "specialty": "risk",
+        "expertise": {
+          "markets": 7,
+          "valuation": 6,
+          "quant": 5,
+          "risk": 10,
+          "deal": 5,
+          "communication": 7
+        },
+        "age": 34,
+        "tenure": 12,
+        "experience": 48,
+        "performance": 7.3,
+        "ambition": 0.92,
+        "relationship": 14,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "kepler",
+            "rank": 3
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc56",
+        "name": "Oliver Hughes",
+        "firm": "signal",
+        "rank": 0,
+        "school": "northbridge",
+        "degree": "phd",
+        "specialty": "risk",
+        "expertise": {
+          "markets": 3,
+          "valuation": 3,
+          "quant": 4,
+          "risk": 6,
+          "deal": 3,
+          "communication": 5
+        },
+        "age": 29,
+        "tenure": 8,
+        "experience": 11,
+        "performance": 1.6,
+        "ambition": 0.68,
+        "relationship": 10,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "signal",
+            "rank": 0
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc57",
+        "name": "Aisha Patel",
+        "firm": "kepler",
+        "rank": 1,
+        "school": "regional",
+        "degree": "college",
+        "specialty": "markets",
+        "expertise": {
+          "markets": 6,
+          "valuation": 4,
+          "quant": 3,
+          "risk": 3,
+          "deal": 6,
+          "communication": 5
+        },
+        "age": 24,
+        "tenure": 1,
+        "experience": 13,
+        "performance": 0.6,
+        "ambition": 0.7,
+        "relationship": 9,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "signal",
+            "rank": 1
+          },
+          {
+            "q": 4,
+            "firm": "kepler",
+            "rank": 1
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc58",
+        "name": "Sam Bennett",
+        "firm": "axis",
+        "rank": 1,
+        "school": "capital",
+        "degree": "phd",
+        "specialty": "markets",
+        "expertise": {
+          "markets": 9,
+          "valuation": 4,
+          "quant": 5,
+          "risk": 6,
+          "deal": 5,
+          "communication": 3
+        },
+        "age": 30,
+        "tenure": 3,
+        "experience": 16,
+        "performance": 5.4,
+        "ambition": 0.86,
+        "relationship": 15,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "signal",
+            "rank": 1
+          },
+          {
+            "q": 2,
+            "firm": "axis",
+            "rank": 1
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc59",
+        "name": "Yuki Santos",
+        "firm": "signal",
+        "rank": 2,
+        "school": "crown",
+        "degree": "phd",
+        "specialty": "markets",
+        "expertise": {
+          "markets": 7,
+          "valuation": 5,
+          "quant": 5,
+          "risk": 4,
+          "deal": 6,
+          "communication": 4
+        },
+        "age": 36,
+        "tenure": 16,
+        "experience": 37,
+        "performance": 1.9,
+        "ambition": 0.33,
+        "relationship": 12,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "signal",
+            "rank": 2
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc60",
+        "name": "Rafael Lee",
+        "firm": "signal",
+        "rank": 3,
+        "school": "willow",
+        "degree": "mfe",
+        "specialty": "quant",
+        "expertise": {
+          "markets": 5,
+          "valuation": 8,
+          "quant": 10,
+          "risk": 5,
+          "deal": 8,
+          "communication": 7
+        },
+        "age": 35,
+        "tenure": 13,
+        "experience": 52,
+        "performance": 3.5,
+        "ambition": 0.78,
+        "relationship": 10,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "signal",
+            "rank": 3
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc61",
+        "name": "Alexis Morgan",
+        "firm": "sterling",
+        "rank": 0,
+        "school": "redwood",
+        "degree": "msc",
+        "specialty": "communication",
+        "expertise": {
+          "markets": 3,
+          "valuation": 3,
+          "quant": 2,
+          "risk": 5,
+          "deal": 3,
+          "communication": 7
+        },
+        "age": 25,
+        "tenure": 8,
+        "experience": 11,
+        "performance": 2.3,
+        "ambition": 0.67,
+        "relationship": 12,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "sterling",
+            "rank": 0
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc62",
+        "name": "Jordan Kim",
+        "firm": "sterling",
+        "rank": 1,
+        "school": "meridian",
+        "degree": "mfe",
+        "specialty": "communication",
+        "expertise": {
+          "markets": 3,
+          "valuation": 3,
+          "quant": 5,
+          "risk": 6,
+          "deal": 6,
+          "communication": 6
+        },
+        "age": 29,
+        "tenure": 16,
+        "experience": 25,
+        "performance": -3.8,
+        "ambition": 0.94,
+        "relationship": 8,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "sterling",
+            "rank": 1
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc63",
+        "name": "Maya Singh",
+        "firm": "sterling",
+        "rank": 1,
+        "school": "willow",
+        "degree": "mfe",
+        "specialty": "deal",
+        "expertise": {
+          "markets": 4,
+          "valuation": 5,
+          "quant": 5,
+          "risk": 3,
+          "deal": 6,
+          "communication": 6
+        },
+        "age": 26,
+        "tenure": 6,
+        "experience": 13,
+        "performance": 0.4,
+        "ambition": 0.52,
+        "relationship": 13,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "sterling",
+            "rank": 1
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc64",
+        "name": "Daniel Brooks",
+        "firm": "sterling",
+        "rank": 2,
+        "school": "granite",
+        "degree": "mba",
+        "specialty": "communication",
+        "expertise": {
+          "markets": 5,
+          "valuation": 7,
+          "quant": 4,
+          "risk": 4,
+          "deal": 5,
+          "communication": 8
+        },
+        "age": 31,
+        "tenure": 12,
+        "experience": 35,
+        "performance": 3.5,
+        "ambition": 0.9,
+        "relationship": 11,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "sterling",
+            "rank": 2
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc65",
+        "name": "Sofia Khan",
+        "firm": "sterling",
+        "rank": 3,
+        "school": "redwood",
+        "degree": "msc",
+        "specialty": "deal",
+        "expertise": {
+          "markets": 6,
+          "valuation": 5,
+          "quant": 5,
+          "risk": 5,
+          "deal": 8,
+          "communication": 6
+        },
+        "age": 36,
+        "tenure": 14,
+        "experience": 53,
+        "performance": 2.1,
+        "ambition": 0.75,
+        "relationship": 14,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "sterling",
+            "rank": 3
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc66",
+        "name": "Ethan Martin",
+        "firm": "bridge",
+        "rank": 0,
+        "school": "atlantic",
+        "degree": "mfe",
+        "specialty": "communication",
+        "expertise": {
+          "markets": 5,
+          "valuation": 3,
+          "quant": 2,
+          "risk": 5,
+          "deal": 3,
+          "communication": 6
+        },
+        "age": 25,
+        "tenure": 9,
+        "experience": 10,
+        "performance": 0.4,
+        "ambition": 0.45,
+        "relationship": 14,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "bridge",
+            "rank": 0
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc67",
+        "name": "Priya Hughes",
+        "firm": "cedar",
+        "rank": 1,
+        "school": "capital",
+        "degree": "college",
+        "specialty": "valuation",
+        "expertise": {
+          "markets": 4,
+          "valuation": 5,
+          "quant": 6,
+          "risk": 6,
+          "deal": 3,
+          "communication": 4
+        },
+        "age": 24,
+        "tenure": 3,
+        "experience": 15,
+        "performance": 1.4,
+        "ambition": 0.86,
+        "relationship": 15,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "bridge",
+            "rank": 1
+          },
+          {
+            "q": 2,
+            "firm": "cedar",
+            "rank": 1
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc68",
+        "name": "Lucas Patel",
+        "firm": "bridge",
+        "rank": 1,
+        "school": "northbridge",
+        "degree": "college",
+        "specialty": "communication",
+        "expertise": {
+          "markets": 4,
+          "valuation": 6,
+          "quant": 5,
+          "risk": 3,
+          "deal": 4,
+          "communication": 6
+        },
+        "age": 25,
+        "tenure": 9,
+        "experience": 18,
+        "performance": 2.9,
+        "ambition": 0.69,
+        "relationship": 11,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "bridge",
+            "rank": 1
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc69",
+        "name": "Hannah Bennett",
+        "firm": "bridge",
+        "rank": 2,
+        "school": "willow",
+        "degree": "mba",
+        "specialty": "markets",
+        "expertise": {
+          "markets": 10,
+          "valuation": 5,
+          "quant": 4,
+          "risk": 7,
+          "deal": 5,
+          "communication": 7
+        },
+        "age": 29,
+        "tenure": 7,
+        "experience": 27,
+        "performance": -0.6,
+        "ambition": 0.67,
+        "relationship": 10,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "bridge",
+            "rank": 2
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc70",
+        "name": "Noah Santos",
+        "firm": "bridge",
+        "rank": 3,
+        "school": "cedar",
+        "degree": "mfe",
+        "specialty": "markets",
+        "expertise": {
+          "markets": 10,
+          "valuation": 5,
+          "quant": 6,
+          "risk": 7,
+          "deal": 5,
+          "communication": 5
+        },
+        "age": 36,
+        "tenure": 15,
+        "experience": 53,
+        "performance": -2.8,
+        "ambition": 0.59,
+        "relationship": 12,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "bridge",
+            "rank": 3
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc71",
+        "name": "Amira Lee",
+        "firm": "summit",
+        "rank": 0,
+        "school": "lakeside",
+        "degree": "college",
+        "specialty": "risk",
+        "expertise": {
+          "markets": 2,
+          "valuation": 5,
+          "quant": 5,
+          "risk": 4,
+          "deal": 3,
+          "communication": 5
+        },
+        "age": 22,
+        "tenure": 8,
+        "experience": 8,
+        "performance": -0.6,
+        "ambition": 0.41,
+        "relationship": 27,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "summit",
+            "rank": 0
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc72",
+        "name": "Leo Mitchell",
+        "firm": "summit",
+        "rank": 1,
+        "school": "lakeside",
+        "degree": "college",
+        "specialty": "risk",
+        "expertise": {
+          "markets": 3,
+          "valuation": 6,
+          "quant": 6,
+          "risk": 9,
+          "deal": 6,
+          "communication": 6
+        },
+        "age": 25,
+        "tenure": 13,
+        "experience": 19,
+        "performance": 1.4,
+        "ambition": 0.46,
+        "relationship": 25,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "summit",
+            "rank": 1
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc73",
+        "name": "Isabel Nguyen",
+        "firm": "summit",
+        "rank": 1,
+        "school": "crown",
+        "degree": "mba",
+        "specialty": "risk",
+        "expertise": {
+          "markets": 4,
+          "valuation": 5,
+          "quant": 6,
+          "risk": 7,
+          "deal": 5,
+          "communication": 3
+        },
+        "age": 25,
+        "tenure": 5,
+        "experience": 12,
+        "performance": 2.1,
+        "ambition": 0.6,
+        "relationship": 12,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "summit",
+            "rank": 1
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc74",
+        "name": "Marcus Chen",
+        "firm": "summit",
+        "rank": 2,
+        "school": "prairie",
+        "degree": "mba",
+        "specialty": "valuation",
+        "expertise": {
+          "markets": 7,
+          "valuation": 7,
+          "quant": 5,
+          "risk": 6,
+          "deal": 4,
+          "communication": 5
+        },
+        "age": 31,
+        "tenure": 13,
+        "experience": 35,
+        "performance": 1,
+        "ambition": 0.48,
+        "relationship": 14,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "summit",
+            "rank": 2
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc75",
+        "name": "Nina Reyes",
+        "firm": "summit",
+        "rank": 3,
+        "school": "regional",
+        "degree": "college",
+        "specialty": "risk",
+        "expertise": {
+          "markets": 8,
+          "valuation": 6,
+          "quant": 7,
+          "risk": 9,
+          "deal": 8,
+          "communication": 6
+        },
+        "age": 32,
+        "tenure": 9,
+        "experience": 45,
+        "performance": 7.3,
+        "ambition": 0.26,
+        "relationship": 11,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "summit",
+            "rank": 3
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc76",
+        "name": "Oliver Wang",
+        "firm": "redwood",
+        "rank": 0,
+        "school": "cedar",
+        "degree": "msc",
+        "specialty": "risk",
+        "expertise": {
+          "markets": 3,
+          "valuation": 4,
+          "quant": 3,
+          "risk": 8,
+          "deal": 4,
+          "communication": 3
+        },
+        "age": 24,
+        "tenure": 5,
+        "experience": 7,
+        "performance": 3.6,
+        "ambition": 0.8,
+        "relationship": 11,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "redwood",
+            "rank": 0
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc77",
+        "name": "Aisha Park",
+        "firm": "redwood",
+        "rank": 1,
+        "school": "meridian",
+        "degree": "msc",
+        "specialty": "risk",
+        "expertise": {
+          "markets": 6,
+          "valuation": 5,
+          "quant": 5,
+          "risk": 5,
+          "deal": 6,
+          "communication": 3
+        },
+        "age": 25,
+        "tenure": 6,
+        "experience": 12,
+        "performance": 0.3,
+        "ambition": 0.84,
+        "relationship": 10,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "redwood",
+            "rank": 1
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc78",
+        "name": "Sam Rivera",
+        "firm": "redwood",
+        "rank": 1,
+        "school": "harbor",
+        "degree": "mfe",
+        "specialty": "risk",
+        "expertise": {
+          "markets": 4,
+          "valuation": 6,
+          "quant": 5,
+          "risk": 6,
+          "deal": 6,
+          "communication": 6
+        },
+        "age": 27,
+        "tenure": 12,
+        "experience": 19,
+        "performance": 4.9,
+        "ambition": 0.29,
+        "relationship": 10,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "redwood",
+            "rank": 1
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc79",
+        "name": "Yuki Sato",
+        "firm": "granite",
+        "rank": 2,
+        "school": "summit",
+        "degree": "mba",
+        "specialty": "risk",
+        "expertise": {
+          "markets": 5,
+          "valuation": 5,
+          "quant": 7,
+          "risk": 10,
+          "deal": 6,
+          "communication": 4
+        },
+        "age": 31,
+        "tenure": 0,
+        "experience": 35,
+        "performance": 3.8,
+        "ambition": 0.67,
+        "relationship": 10,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "redwood",
+            "rank": 2
+          },
+          {
+            "q": 5,
+            "firm": "granite",
+            "rank": 2
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc80",
+        "name": "Rafael Silva",
+        "firm": "redwood",
+        "rank": 3,
+        "school": "cedar",
+        "degree": "msc",
+        "specialty": "deal",
+        "expertise": {
+          "markets": 7,
+          "valuation": 7,
+          "quant": 5,
+          "risk": 5,
+          "deal": 9,
+          "communication": 6
+        },
+        "age": 33,
+        "tenure": 5,
+        "experience": 44,
+        "performance": 1.4,
+        "ambition": 0.9,
+        "relationship": 8,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "redwood",
+            "rank": 3
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc81",
+        "name": "Alexis Santos",
+        "firm": "horizonvc",
+        "rank": 0,
+        "school": "lakeside",
+        "degree": "msc",
+        "specialty": "deal",
+        "expertise": {
+          "markets": 5,
+          "valuation": 2,
+          "quant": 4,
+          "risk": 4,
+          "deal": 5,
+          "communication": 5
+        },
+        "age": 25,
+        "tenure": 8,
+        "experience": 10,
+        "performance": -3.9,
+        "ambition": 0.44,
+        "relationship": 23,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "horizonvc",
+            "rank": 0
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc82",
+        "name": "Jordan Lee",
+        "firm": "horizonvc",
+        "rank": 1,
+        "school": "cedar",
+        "degree": "college",
+        "specialty": "risk",
+        "expertise": {
+          "markets": 6,
+          "valuation": 4,
+          "quant": 4,
+          "risk": 5,
+          "deal": 6,
+          "communication": 4
+        },
+        "age": 25,
+        "tenure": 13,
+        "experience": 19,
+        "performance": -2.3,
+        "ambition": 0.25,
+        "relationship": 11,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "horizonvc",
+            "rank": 1
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc83",
+        "name": "Maya Mitchell",
+        "firm": "horizonvc",
+        "rank": 1,
+        "school": "redwood",
+        "degree": "msc",
+        "specialty": "risk",
+        "expertise": {
+          "markets": 4,
+          "valuation": 6,
+          "quant": 4,
+          "risk": 8,
+          "deal": 5,
+          "communication": 6
+        },
+        "age": 28,
+        "tenure": 15,
+        "experience": 23,
+        "performance": -2,
+        "ambition": 0.94,
+        "relationship": 15,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "horizonvc",
+            "rank": 1
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc84",
+        "name": "Daniel Nguyen",
+        "firm": "horizonvc",
+        "rank": 2,
+        "school": "meridian",
+        "degree": "mfe",
+        "specialty": "valuation",
+        "expertise": {
+          "markets": 6,
+          "valuation": 9,
+          "quant": 7,
+          "risk": 7,
+          "deal": 5,
+          "communication": 5
+        },
+        "age": 32,
+        "tenure": 16,
+        "experience": 37,
+        "performance": 2.3,
+        "ambition": 0.26,
+        "relationship": 14,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "horizonvc",
+            "rank": 2
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc85",
+        "name": "Sofia Chen",
+        "firm": "horizonvc",
+        "rank": 3,
+        "school": "crown",
+        "degree": "mba",
+        "specialty": "risk",
+        "expertise": {
+          "markets": 6,
+          "valuation": 6,
+          "quant": 7,
+          "risk": 9,
+          "deal": 6,
+          "communication": 7
+        },
+        "age": 35,
+        "tenure": 15,
+        "experience": 52,
+        "performance": 2.8,
+        "ambition": 0.6,
+        "relationship": 14,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "horizonvc",
+            "rank": 3
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc86",
+        "name": "Ethan Reyes",
+        "firm": "stratagem",
+        "rank": 0,
+        "school": "harbor",
+        "degree": "mfe",
+        "specialty": "valuation",
+        "expertise": {
+          "markets": 4,
+          "valuation": 7,
+          "quant": 2,
+          "risk": 5,
+          "deal": 2,
+          "communication": 5
+        },
+        "age": 25,
+        "tenure": 8,
+        "experience": 11,
+        "performance": -0.6,
+        "ambition": 0.95,
+        "relationship": 14,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "stratagem",
+            "rank": 0
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc87",
+        "name": "Priya Wang",
+        "firm": "stratagem",
+        "rank": 1,
+        "school": "lakeside",
+        "degree": "msc",
+        "specialty": "communication",
+        "expertise": {
+          "markets": 6,
+          "valuation": 3,
+          "quant": 6,
+          "risk": 5,
+          "deal": 5,
+          "communication": 8
+        },
+        "age": 28,
+        "tenure": 12,
+        "experience": 21,
+        "performance": -0.3,
+        "ambition": 0.32,
+        "relationship": 29,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "stratagem",
+            "rank": 1
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc88",
+        "name": "Lucas Park",
+        "firm": "stratagem",
+        "rank": 1,
+        "school": "meridian",
+        "degree": "msc",
+        "specialty": "valuation",
+        "expertise": {
+          "markets": 3,
+          "valuation": 7,
+          "quant": 3,
+          "risk": 3,
+          "deal": 3,
+          "communication": 3
+        },
+        "age": 26,
+        "tenure": 7,
+        "experience": 14,
+        "performance": -0.7,
+        "ambition": 0.29,
+        "relationship": 8,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "stratagem",
+            "rank": 1
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc89",
+        "name": "Hannah Rivera",
+        "firm": "stratagem",
+        "rank": 2,
+        "school": "cedar",
+        "degree": "msc",
+        "specialty": "markets",
+        "expertise": {
+          "markets": 9,
+          "valuation": 4,
+          "quant": 5,
+          "risk": 4,
+          "deal": 6,
+          "communication": 6
+        },
+        "age": 31,
+        "tenure": 13,
+        "experience": 35,
+        "performance": 3.1,
+        "ambition": 0.61,
+        "relationship": 12,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "stratagem",
+            "rank": 2
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc90",
+        "name": "Noah Sato",
+        "firm": "stratagem",
+        "rank": 3,
+        "school": "harbor",
+        "degree": "mba",
+        "specialty": "valuation",
+        "expertise": {
+          "markets": 5,
+          "valuation": 10,
+          "quant": 7,
+          "risk": 5,
+          "deal": 8,
+          "communication": 6
+        },
+        "age": 34,
+        "tenure": 12,
+        "experience": 48,
+        "performance": 8.1,
+        "ambition": 0.58,
+        "relationship": 10,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "stratagem",
+            "rank": 3
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc91",
+        "name": "Amira Silva",
+        "firm": "verity",
+        "rank": 0,
+        "school": "regional",
+        "degree": "mba",
+        "specialty": "deal",
+        "expertise": {
+          "markets": 2,
+          "valuation": 2,
+          "quant": 3,
+          "risk": 3,
+          "deal": 7,
+          "communication": 3
+        },
+        "age": 25,
+        "tenure": 9,
+        "experience": 9,
+        "performance": -2.3,
+        "ambition": 0.67,
+        "relationship": 16,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "verity",
+            "rank": 0
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc92",
+        "name": "Leo Morgan",
+        "firm": "verity",
+        "rank": 1,
+        "school": "metropolitan",
+        "degree": "mba",
+        "specialty": "markets",
+        "expertise": {
+          "markets": 6,
+          "valuation": 4,
+          "quant": 5,
+          "risk": 6,
+          "deal": 5,
+          "communication": 6
+        },
+        "age": 28,
+        "tenure": 15,
+        "experience": 21,
+        "performance": 3.4,
+        "ambition": 0.5,
+        "relationship": 8,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "verity",
+            "rank": 1
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc93",
+        "name": "Isabel Kim",
+        "firm": "ledgerstone",
+        "rank": 1,
+        "school": "atlantic",
+        "degree": "msc",
+        "specialty": "deal",
+        "expertise": {
+          "markets": 5,
+          "valuation": 3,
+          "quant": 3,
+          "risk": 4,
+          "deal": 6,
+          "communication": 3
+        },
+        "age": 26,
+        "tenure": 2,
+        "experience": 16,
+        "performance": -2.5,
+        "ambition": 0.55,
+        "relationship": 16,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "verity",
+            "rank": 1
+          },
+          {
+            "q": 3,
+            "firm": "ledgerstone",
+            "rank": 1
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc94",
+        "name": "Marcus Singh",
+        "firm": "verity",
+        "rank": 2,
+        "school": "metropolitan",
+        "degree": "college",
+        "specialty": "valuation",
+        "expertise": {
+          "markets": 7,
+          "valuation": 7,
+          "quant": 4,
+          "risk": 4,
+          "deal": 4,
+          "communication": 6
+        },
+        "age": 30,
+        "tenure": 16,
+        "experience": 37,
+        "performance": 2.7,
+        "ambition": 0.45,
+        "relationship": 8,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "verity",
+            "rank": 2
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc95",
+        "name": "Nina Brooks",
+        "firm": "ledgerstone",
+        "rank": 3,
+        "school": "harbor",
+        "degree": "msc",
+        "specialty": "valuation",
+        "expertise": {
+          "markets": 6,
+          "valuation": 10,
+          "quant": 5,
+          "risk": 8,
+          "deal": 5,
+          "communication": 8
+        },
+        "age": 33,
+        "tenure": 3,
+        "experience": 43,
+        "performance": 8.5,
+        "ambition": 0.67,
+        "relationship": 14,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "verity",
+            "rank": 3
+          },
+          {
+            "q": 2,
+            "firm": "ledgerstone",
+            "rank": 3
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc96",
+        "name": "Oliver Khan",
+        "firm": "sequoiafiction",
+        "rank": 0,
+        "school": "redwood",
+        "degree": "college",
+        "specialty": "risk",
+        "expertise": {
+          "markets": 4,
+          "valuation": 4,
+          "quant": 2,
+          "risk": 5,
+          "deal": 5,
+          "communication": 2
+        },
+        "age": 23,
+        "tenure": 8,
+        "experience": 10,
+        "performance": -1,
+        "ambition": 0.3,
+        "relationship": 9,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "sequoiafiction",
+            "rank": 0
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc97",
+        "name": "Aisha Martin",
+        "firm": "sequoiafiction",
+        "rank": 1,
+        "school": "summit",
+        "degree": "msc",
+        "specialty": "deal",
+        "expertise": {
+          "markets": 6,
+          "valuation": 4,
+          "quant": 4,
+          "risk": 5,
+          "deal": 8,
+          "communication": 6
+        },
+        "age": 28,
+        "tenure": 12,
+        "experience": 21,
+        "performance": 1,
+        "ambition": 0.61,
+        "relationship": 10,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "sequoiafiction",
+            "rank": 1
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc98",
+        "name": "Sam Hughes",
+        "firm": "sequoiafiction",
+        "rank": 1,
+        "school": "willow",
+        "degree": "mba",
+        "specialty": "risk",
+        "expertise": {
+          "markets": 3,
+          "valuation": 5,
+          "quant": 5,
+          "risk": 10,
+          "deal": 5,
+          "communication": 6
+        },
+        "age": 26,
+        "tenure": 5,
+        "experience": 14,
+        "performance": 3.2,
+        "ambition": 0.7,
+        "relationship": 12,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "sequoiafiction",
+            "rank": 1
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc99",
+        "name": "Yuki Patel",
+        "firm": "sequoiafiction",
+        "rank": 2,
+        "school": "harbor",
+        "degree": "msc",
+        "specialty": "valuation",
+        "expertise": {
+          "markets": 5,
+          "valuation": 8,
+          "quant": 5,
+          "risk": 4,
+          "deal": 4,
+          "communication": 5
+        },
+        "age": 31,
+        "tenure": 13,
+        "experience": 33,
+        "performance": 3.7,
+        "ambition": 0.61,
+        "relationship": 12,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "sequoiafiction",
+            "rank": 2
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc100",
+        "name": "Rafael Bennett",
+        "firm": "horizonvc",
+        "rank": 3,
+        "school": "summit",
+        "degree": "mba",
+        "specialty": "valuation",
+        "expertise": {
+          "markets": 6,
+          "valuation": 10,
+          "quant": 8,
+          "risk": 8,
+          "deal": 8,
+          "communication": 5
+        },
+        "age": 36,
+        "tenure": 1,
+        "experience": 53,
+        "performance": 6.9,
+        "ambition": 0.87,
+        "relationship": 15,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "sequoiafiction",
+            "rank": 3
+          },
+          {
+            "q": 4,
+            "firm": "horizonvc",
+            "rank": 3
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc101",
+        "name": "Alexis Sato",
+        "firm": "cairn",
+        "rank": 0,
+        "school": "meridian",
+        "degree": "mfe",
+        "specialty": "valuation",
+        "expertise": {
+          "markets": 5,
+          "valuation": 5,
+          "quant": 5,
+          "risk": 4,
+          "deal": 5,
+          "communication": 5
+        },
+        "age": 25,
+        "tenure": 9,
+        "experience": 10,
+        "performance": -0.4,
+        "ambition": 0.3,
+        "relationship": 10,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "cairn",
+            "rank": 0
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc102",
+        "name": "Jordan Silva",
+        "firm": "cairn",
+        "rank": 1,
+        "school": "metropolitan",
+        "degree": "mba",
+        "specialty": "valuation",
+        "expertise": {
+          "markets": 4,
+          "valuation": 9,
+          "quant": 3,
+          "risk": 5,
+          "deal": 3,
+          "communication": 5
+        },
+        "age": 26,
+        "tenure": 6,
+        "experience": 13,
+        "performance": 1.1,
+        "ambition": 0.85,
+        "relationship": 8,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "cairn",
+            "rank": 1
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc103",
+        "name": "Maya Morgan",
+        "firm": "cairn",
+        "rank": 1,
+        "school": "atlantic",
+        "degree": "college",
+        "specialty": "deal",
+        "expertise": {
+          "markets": 6,
+          "valuation": 3,
+          "quant": 3,
+          "risk": 6,
+          "deal": 6,
+          "communication": 6
+        },
+        "age": 25,
+        "tenure": 14,
+        "experience": 20,
+        "performance": 0,
+        "ambition": 0.54,
+        "relationship": 15,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "cairn",
+            "rank": 1
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc104",
+        "name": "Daniel Kim",
+        "firm": "cairn",
+        "rank": 2,
+        "school": "willow",
+        "degree": "msc",
+        "specialty": "communication",
+        "expertise": {
+          "markets": 5,
+          "valuation": 6,
+          "quant": 4,
+          "risk": 7,
+          "deal": 6,
+          "communication": 8
+        },
+        "age": 30,
+        "tenure": 8,
+        "experience": 29,
+        "performance": 1.3,
+        "ambition": 0.57,
+        "relationship": 9,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "cairn",
+            "rank": 2
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc105",
+        "name": "Sofia Singh",
+        "firm": "cairn",
+        "rank": 3,
+        "school": "harbor",
+        "degree": "college",
+        "specialty": "communication",
+        "expertise": {
+          "markets": 7,
+          "valuation": 7,
+          "quant": 6,
+          "risk": 7,
+          "deal": 5,
+          "communication": 8
+        },
+        "age": 32,
+        "tenure": 9,
+        "experience": 46,
+        "performance": 3.2,
+        "ambition": 0.62,
+        "relationship": 9,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "cairn",
+            "rank": 3
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc106",
+        "name": "Ethan Brooks",
+        "firm": "ledgerstone",
+        "rank": 0,
+        "school": "cedar",
+        "degree": "mba",
+        "specialty": "deal",
+        "expertise": {
+          "markets": 4,
+          "valuation": 5,
+          "quant": 3,
+          "risk": 2,
+          "deal": 5,
+          "communication": 4
+        },
+        "age": 24,
+        "tenure": 5,
+        "experience": 6,
+        "performance": -1.9,
+        "ambition": 0.38,
+        "relationship": 14,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "ledgerstone",
+            "rank": 0
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc107",
+        "name": "Priya Khan",
+        "firm": "ledgerstone",
+        "rank": 1,
+        "school": "regional",
+        "degree": "msc",
+        "specialty": "deal",
+        "expertise": {
+          "markets": 5,
+          "valuation": 5,
+          "quant": 6,
+          "risk": 3,
+          "deal": 8,
+          "communication": 4
+        },
+        "age": 28,
+        "tenure": 14,
+        "experience": 23,
+        "performance": -3.8,
+        "ambition": 0.73,
+        "relationship": 15,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "ledgerstone",
+            "rank": 1
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc108",
+        "name": "Lucas Martin",
+        "firm": "ledgerstone",
+        "rank": 1,
+        "school": "willow",
+        "degree": "msc",
+        "specialty": "markets",
+        "expertise": {
+          "markets": 9,
+          "valuation": 6,
+          "quant": 3,
+          "risk": 6,
+          "deal": 5,
+          "communication": 4
+        },
+        "age": 27,
+        "tenure": 11,
+        "experience": 19,
+        "performance": 3.6,
+        "ambition": 0.59,
+        "relationship": 9,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "ledgerstone",
+            "rank": 1
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc109",
+        "name": "Hannah Hughes",
+        "firm": "verity",
+        "rank": 2,
+        "school": "crown",
+        "degree": "mba",
+        "specialty": "deal",
+        "expertise": {
+          "markets": 6,
+          "valuation": 5,
+          "quant": 6,
+          "risk": 7,
+          "deal": 10,
+          "communication": 7
+        },
+        "age": 29,
+        "tenure": 0,
+        "experience": 26,
+        "performance": 4.5,
+        "ambition": 0.74,
+        "relationship": 14,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "ledgerstone",
+            "rank": 2
+          },
+          {
+            "q": 5,
+            "firm": "verity",
+            "rank": 2
+          }
+        ],
+        "projects": 0
+      },
+      {
+        "id": "npc110",
+        "name": "Noah Patel",
+        "firm": "verity",
+        "rank": 3,
+        "school": "crown",
+        "degree": "mba",
+        "specialty": "valuation",
+        "expertise": {
+          "markets": 5,
+          "valuation": 10,
+          "quant": 7,
+          "risk": 8,
+          "deal": 8,
+          "communication": 8
+        },
+        "age": 35,
+        "tenure": 0,
+        "experience": 52,
+        "performance": 5.2,
+        "ambition": 0.89,
+        "relationship": 10,
+        "lastContact": -1,
+        "history": [
+          {
+            "q": 0,
+            "firm": "ledgerstone",
+            "rank": 3
+          },
+          {
+            "q": 5,
+            "firm": "verity",
+            "rank": 3
+          }
+        ],
+        "projects": 0
+      }
+    ],
+    "news": [
+      {
+        "q": 5,
+        "en": "Noah Patel moved from Ledgerstone Advisory & Assurance to Verity Assurance.",
+        "zh": "Noah Patel 从 Ledgerstone Advisory & Assurance 跳槽至 Verity Assurance。",
+        "kind": "info"
+      },
+      {
+        "q": 5,
+        "en": "Hannah Hughes moved from Ledgerstone Advisory & Assurance to Verity Assurance.",
+        "zh": "Hannah Hughes 从 Ledgerstone Advisory & Assurance 跳槽至 Verity Assurance。",
+        "kind": "info"
+      },
+      {
+        "q": 5,
+        "en": "Yuki Sato moved from Redwood Growth Equity to Granite Equity.",
+        "zh": "Yuki Sato 从 Redwood Growth Equity 跳槽至 Granite Equity。",
+        "kind": "info"
+      },
+      {
+        "q": 5,
+        "en": "Ethan Patel moved from Cedar Advisory to Meridian Securities.",
+        "zh": "Ethan Patel 从 Cedar Advisory 跳槽至 Meridian Securities。",
+        "kind": "info"
+      },
+      {
+        "q": 4,
+        "en": "Rafael Bennett moved from Crestline Venture Partners to Horizon Ventures.",
+        "zh": "Rafael Bennett 从 Crestline Venture Partners 跳槽至 Horizon Ventures。",
+        "kind": "info"
+      },
+      {
+        "q": 4,
+        "en": "Aisha Patel moved from Signal Foundry to Kepler Systematic.",
+        "zh": "Aisha Patel 从 Signal Foundry 跳槽至 Kepler Systematic。",
+        "kind": "info"
+      },
+      {
+        "q": 4,
+        "en": "Amira Kim moved from Kepler Systematic to Vector Ridge.",
+        "zh": "Amira Kim 从 Kepler Systematic 跳槽至 Vector Ridge。",
+        "kind": "info"
+      },
+      {
+        "q": 4,
+        "en": "Isabel Brooks promoted at Kepler Systematic.",
+        "zh": "Isabel Brooks 在 Kepler Systematic 获得晋升。",
+        "kind": "good"
+      },
+      {
+        "q": 3,
+        "en": "Isabel Kim moved from Verity Assurance to Ledgerstone Advisory & Assurance.",
+        "zh": "Isabel Kim 从 Verity Assurance 跳槽至 Ledgerstone Advisory & Assurance。",
+        "kind": "info"
+      },
+      {
+        "q": 2,
+        "en": "Nina Brooks moved from Verity Assurance to Ledgerstone Advisory & Assurance.",
+        "zh": "Nina Brooks 从 Verity Assurance 跳槽至 Ledgerstone Advisory & Assurance。",
+        "kind": "info"
+      },
+      {
+        "q": 2,
+        "en": "Priya Hughes moved from Bridgepoint Advisory to Cedar Advisory.",
+        "zh": "Priya Hughes 从 Bridgepoint Advisory 跳槽至 Cedar Advisory。",
+        "kind": "info"
+      },
+      {
+        "q": 2,
+        "en": "Sam Bennett moved from Signal Foundry to Axis Quantitative.",
+        "zh": "Sam Bennett 从 Signal Foundry 跳槽至 Axis Quantitative。",
+        "kind": "info"
+      },
+      {
+        "q": 2,
+        "en": "Hannah Lee moved from Cedar Advisory to Meridian Securities.",
+        "zh": "Hannah Lee 从 Cedar Advisory 跳槽至 Meridian Securities。",
+        "kind": "info"
+      },
+      {
+        "q": 1,
+        "en": "Isabel Reyes moved from Granite Equity to Oakline Partners.",
+        "zh": "Isabel Reyes 从 Granite Equity 跳槽至 Oakline Partners。",
+        "kind": "info"
+      },
+      {
+        "q": 1,
+        "en": "Lucas Santos moved from Cedar Advisory to Sterling Global Markets.",
+        "zh": "Lucas Santos 从 Cedar Advisory 跳槽至 Sterling Global Markets。",
+        "kind": "info"
+      },
+      {
+        "q": 1,
+        "en": "Leo Khan moved from Axis Quantitative to Signal Foundry.",
+        "zh": "Leo Khan 从 Axis Quantitative 跳槽至 Signal Foundry。",
+        "kind": "info"
+      }
+    ]
+  },
+  "desk": {
+    "policy": "standard",
+    "budget": "standard",
+    "pending": null,
+    "history": [
+      {
+        "q": 1,
+        "firm": "meridian",
+        "route": "ib",
+        "department": "ma",
+        "rank": 1,
+        "policy": "standard",
+        "budget": "standard",
+        "revenue": 0,
+        "operating": 0.079,
+        "compensation": 0.044,
+        "profit": -0.123,
+        "case": {
+          "id": null,
+          "option": null,
+          "outcome": "notSelected",
+          "value": 0,
+          "overlay": 0
+        }
+      },
+      {
+        "q": 2,
+        "firm": "meridian",
+        "route": "ib",
+        "department": "ma",
+        "rank": 1,
+        "policy": "standard",
+        "budget": "standard",
+        "revenue": 1.87,
+        "operating": 0.079,
+        "compensation": 0.044,
+        "profit": 1.747,
+        "case": {
+          "id": null,
+          "option": null,
+          "outcome": "notSelected",
+          "value": 0,
+          "overlay": 0
+        }
+      },
+      {
+        "q": 3,
+        "firm": "meridian",
+        "route": "ib",
+        "department": "ma",
+        "rank": 1,
+        "policy": "standard",
+        "budget": "standard",
+        "revenue": 0,
+        "operating": 0.079,
+        "compensation": 0.044,
+        "profit": -0.123,
+        "case": {
+          "id": null,
+          "option": null,
+          "outcome": "notSelected",
+          "value": 0,
+          "overlay": 0
+        }
+      },
+      {
+        "q": 4,
+        "firm": "meridian",
+        "route": "ib",
+        "department": "ma",
+        "rank": 1,
+        "policy": "standard",
+        "budget": "standard",
+        "revenue": 0.87,
+        "operating": 0.079,
+        "compensation": 0.1234,
+        "profit": 0.6676,
+        "case": {
+          "id": null,
+          "option": null,
+          "outcome": "notSelected",
+          "value": 0,
+          "overlay": 0
+        }
+      },
+      {
+        "q": 5,
+        "firm": "meridian",
+        "route": "ib",
+        "department": "ma",
+        "rank": 1,
+        "policy": "standard",
+        "budget": "standard",
+        "revenue": 0,
+        "operating": 0.079,
+        "compensation": 0.044,
+        "profit": -0.123,
+        "case": {
+          "id": null,
+          "option": null,
+          "outcome": "notSelected",
+          "value": 0,
+          "overlay": 0
+        }
+      }
+    ],
+    "revenueMark": 2.74,
+    "startQ": 0
+  },
+  "education": {
+    "pending": null,
+    "offer": null,
+    "active": null,
+    "completed": [],
+    "history": [],
+    "cooldown": 0
+  },
+  "companies": {
+    "startQ": 0,
+    "rng": 2441788706,
+    "entities": [
+      {
+        "id": "aster",
+        "name": "Aster Software",
+        "sector": {
+          "en": "Technology",
+          "zh": "软件"
+        },
+        "revenue": 234.46,
+        "margin": 23.61,
+        "cash": 177.09,
+        "debt": 110,
+        "shares": 20,
+        "capex": 16,
+        "price": 133.19,
+        "history": [
+          {
+            "q": 1,
+            "revenue": 222.94,
+            "margin": 25.58,
+            "cash": 99.76,
+            "debt": 110,
+            "price": 120.32
+          },
+          {
+            "q": 2,
+            "revenue": 225.3,
+            "margin": 26.3,
+            "cash": 120.66,
+            "debt": 110,
+            "price": 126.74
+          },
+          {
+            "q": 3,
+            "revenue": 235.61,
+            "margin": 24.15,
+            "cash": 140.46,
+            "debt": 110,
+            "price": 125.58
+          },
+          {
+            "q": 4,
+            "revenue": 233.84,
+            "margin": 22.51,
+            "cash": 158.1,
+            "debt": 110,
+            "price": 128.47
+          },
+          {
+            "q": 5,
+            "revenue": 234.46,
+            "margin": 23.61,
+            "cash": 177.09,
+            "debt": 110,
+            "price": 133.19
+          }
+        ]
+      },
+      {
+        "id": "boreal",
+        "name": "Boreal Energy",
+        "sector": {
+          "en": "Energy",
+          "zh": "能源"
+        },
+        "revenue": 326.73,
+        "margin": 20.38,
+        "cash": 200.88,
+        "debt": 300,
+        "shares": 25,
+        "capex": 18,
+        "price": 97.19,
+        "history": [
+          {
+            "q": 1,
+            "revenue": 333.34,
+            "margin": 22.97,
+            "cash": 102.23,
+            "debt": 300,
+            "price": 111.41
+          },
+          {
+            "q": 2,
+            "revenue": 328.54,
+            "margin": 22.87,
+            "cash": 128.81,
+            "debt": 300,
+            "price": 103.22
+          },
+          {
+            "q": 3,
+            "revenue": 328.59,
+            "margin": 22.42,
+            "cash": 154.88,
+            "debt": 300,
+            "price": 96.94
+          },
+          {
+            "q": 4,
+            "revenue": 331.73,
+            "margin": 20.75,
+            "cash": 178.45,
+            "debt": 300,
+            "price": 98.13
+          },
+          {
+            "q": 5,
+            "revenue": 326.73,
+            "margin": 20.38,
+            "cash": 200.88,
+            "debt": 300,
+            "price": 97.19
+          }
+        ]
+      },
+      {
+        "id": "cobalt",
+        "name": "Cobalt Industrials",
+        "sector": {
+          "en": "Industrials",
+          "zh": "工业"
+        },
+        "revenue": 263.3,
+        "margin": 12.89,
+        "cash": 91.95,
+        "debt": 180,
+        "shares": 18,
+        "capex": 22,
+        "price": 68.76,
+        "history": [
+          {
+            "q": 1,
+            "revenue": 262.22,
+            "margin": 14.99,
+            "cash": 67.42,
+            "debt": 180,
+            "price": 69.7
+          },
+          {
+            "q": 2,
+            "revenue": 267.2,
+            "margin": 15.25,
+            "cash": 75.61,
+            "debt": 180,
+            "price": 73.43
+          },
+          {
+            "q": 3,
+            "revenue": 261.56,
+            "margin": 14.44,
+            "cash": 82.44,
+            "debt": 180,
+            "price": 68.82
+          },
+          {
+            "q": 4,
+            "revenue": 260.43,
+            "margin": 12.87,
+            "cash": 87.09,
+            "debt": 180,
+            "price": 69.36
+          },
+          {
+            "q": 5,
+            "revenue": 263.3,
+            "margin": 12.89,
+            "cash": 91.95,
+            "debt": 180,
+            "price": 68.76
+          }
+        ]
+      },
+      {
+        "id": "dawn",
+        "name": "Dawn Health",
+        "sector": {
+          "en": "Healthcare",
+          "zh": "医疗"
+        },
+        "revenue": 187.4,
+        "margin": 19.95,
+        "cash": 107.08,
+        "debt": 95,
+        "shares": 15,
+        "capex": 15,
+        "price": 88.45,
+        "history": [
+          {
+            "q": 1,
+            "revenue": 182.88,
+            "margin": 21.05,
+            "cash": 63.09,
+            "debt": 95,
+            "price": 95.06
+          },
+          {
+            "q": 2,
+            "revenue": 184,
+            "margin": 22.29,
+            "cash": 75.47,
+            "debt": 95,
+            "price": 96.85
+          },
+          {
+            "q": 3,
+            "revenue": 189.39,
+            "margin": 20.34,
+            "cash": 86.67,
+            "debt": 95,
+            "price": 91.34
+          },
+          {
+            "q": 4,
+            "revenue": 186.05,
+            "margin": 19.22,
+            "cash": 96.47,
+            "debt": 95,
+            "price": 90.74
+          },
+          {
+            "q": 5,
+            "revenue": 187.4,
+            "margin": 19.95,
+            "cash": 107.08,
+            "debt": 95,
+            "price": 88.45
+          }
+        ]
+      },
+      {
+        "id": "ever",
+        "name": "Evergreen Consumer",
+        "sector": {
+          "en": "Consumer",
+          "zh": "消费"
+        },
+        "revenue": 326.64,
+        "margin": 11,
+        "cash": 96.87,
+        "debt": 130,
+        "shares": 30,
+        "capex": 20,
+        "price": 44.24,
+        "history": [
+          {
+            "q": 1,
+            "revenue": 310.08,
+            "margin": 12.85,
+            "cash": 64.03,
+            "debt": 130,
+            "price": 45.95
+          },
+          {
+            "q": 2,
+            "revenue": 316.73,
+            "margin": 13.36,
+            "cash": 74.33,
+            "debt": 130,
+            "price": 47.62
+          },
+          {
+            "q": 3,
+            "revenue": 315.59,
+            "margin": 11.96,
+            "cash": 82.44,
+            "debt": 130,
+            "price": 45.71
+          },
+          {
+            "q": 4,
+            "revenue": 320.91,
+            "margin": 11.26,
+            "cash": 89.71,
+            "debt": 130,
+            "price": 44.73
+          },
+          {
+            "q": 5,
+            "revenue": 326.64,
+            "margin": 11,
+            "cash": 96.87,
+            "debt": 130,
+            "price": 44.24
+          }
+        ]
+      },
+      {
+        "id": "fjord",
+        "name": "Fjord Infrastructure",
+        "sector": {
+          "en": "Infrastructure",
+          "zh": "基础设施"
+        },
+        "revenue": 160.82,
+        "margin": 32.88,
+        "cash": 113.52,
+        "debt": 370,
+        "shares": 12,
+        "capex": 25,
+        "price": 140.59,
+        "history": [
+          {
+            "q": 1,
+            "revenue": 160.86,
+            "margin": 36.65,
+            "cash": 62.45,
+            "debt": 370,
+            "price": 163.21
+          },
+          {
+            "q": 2,
+            "revenue": 160.62,
+            "margin": 35.4,
+            "cash": 75.94,
+            "debt": 370,
+            "price": 153.9
+          },
+          {
+            "q": 3,
+            "revenue": 163.04,
+            "margin": 34.53,
+            "cash": 89.41,
+            "debt": 370,
+            "price": 145.71
+          },
+          {
+            "q": 4,
+            "revenue": 162.12,
+            "margin": 33.6,
+            "cash": 101.87,
+            "debt": 370,
+            "price": 145.36
+          },
+          {
+            "q": 5,
+            "revenue": 160.82,
+            "margin": 32.88,
+            "cash": 113.52,
+            "debt": 370,
+            "price": 140.59
+          }
+        ]
+      },
+      {
+        "id": "glint",
+        "name": "Glint Payments",
+        "sector": {
+          "en": "Financial technology",
+          "zh": "金融科技"
+        },
+        "revenue": 138.3,
+        "margin": 15.78,
+        "cash": 94.1,
+        "debt": 60,
+        "shares": 10,
+        "capex": 12,
+        "price": 104.4,
+        "history": [
+          {
+            "q": 1,
+            "revenue": 127.02,
+            "margin": 17.45,
+            "cash": 76.67,
+            "debt": 60,
+            "price": 92.93
+          },
+          {
+            "q": 2,
+            "revenue": 130.8,
+            "margin": 16.83,
+            "cash": 81.28,
+            "debt": 60,
+            "price": 98.88
+          },
+          {
+            "q": 3,
+            "revenue": 133.47,
+            "margin": 15.79,
+            "cash": 85.47,
+            "debt": 60,
+            "price": 95.84
+          },
+          {
+            "q": 4,
+            "revenue": 136.07,
+            "margin": 15.37,
+            "cash": 89.56,
+            "debt": 60,
+            "price": 98.85
+          },
+          {
+            "q": 5,
+            "revenue": 138.3,
+            "margin": 15.78,
+            "cash": 94.1,
+            "debt": 60,
+            "price": 104.4
+          }
+        ]
+      },
+      {
+        "id": "helix",
+        "name": "Helix Biotech",
+        "sector": {
+          "en": "Biotechnology",
+          "zh": "生物科技"
+        },
+        "revenue": 72.04,
+        "margin": -13.7,
+        "cash": 65.38,
+        "debt": 45,
+        "shares": 20,
+        "capex": 10,
+        "price": 0.66,
+        "history": [
+          {
+            "q": 1,
+            "revenue": 72.1,
+            "margin": -11.47,
+            "cash": 105.56,
+            "debt": 45,
+            "price": 0.85
+          },
+          {
+            "q": 2,
+            "revenue": 72.68,
+            "margin": -11.47,
+            "cash": 96.09,
+            "debt": 45,
+            "price": 0.76
+          },
+          {
+            "q": 3,
+            "revenue": 72.81,
+            "margin": -13.24,
+            "cash": 86,
+            "debt": 45,
+            "price": 0.68
+          },
+          {
+            "q": 4,
+            "revenue": 72.46,
+            "margin": -14.18,
+            "cash": 75.59,
+            "debt": 45,
+            "price": 0.67
+          },
+          {
+            "q": 5,
+            "revenue": 72.04,
+            "margin": -13.7,
+            "cash": 65.38,
+            "debt": 45,
+            "price": 0.66
+          }
+        ]
+      }
+    ],
+    "startups": [
+      {
+        "id": "orbit",
+        "name": "Orbit Robotics",
+        "sector": {
+          "en": "Industrial robotics",
+          "zh": "工业机器人"
+        },
+        "cash": 10.35,
+        "burn": 2.72,
+        "revenue": 3.28,
+        "valuation": 110,
+        "history": [
+          {
+            "q": 1,
+            "cash": 21.15,
+            "burn": 2.85,
+            "revenue": 1.8,
+            "valuation": 110,
+            "financed": 0
+          },
+          {
+            "q": 2,
+            "cash": 18.36,
+            "burn": 2.79,
+            "revenue": 1.91,
+            "valuation": 110,
+            "financed": 0
+          },
+          {
+            "q": 3,
+            "cash": 15.79,
+            "burn": 2.57,
+            "revenue": 2.26,
+            "valuation": 110,
+            "financed": 0
+          },
+          {
+            "q": 4,
+            "cash": 13.07,
+            "burn": 2.72,
+            "revenue": 3,
+            "valuation": 110,
+            "financed": 0
+          },
+          {
+            "q": 5,
+            "cash": 10.35,
+            "burn": 2.72,
+            "revenue": 3.28,
+            "valuation": 110,
+            "financed": 0
+          }
+        ]
+      },
+      {
+        "id": "mosaic",
+        "name": "Mosaic Clinical AI",
+        "sector": {
+          "en": "Healthcare software",
+          "zh": "医疗软件"
+        },
+        "cash": 16.52,
+        "burn": 3.4,
+        "revenue": 2.13,
+        "valuation": 90.49,
+        "history": [
+          {
+            "q": 1,
+            "cash": 10.27,
+            "burn": 2.73,
+            "revenue": 1.28,
+            "valuation": 72,
+            "financed": 0
+          },
+          {
+            "q": 2,
+            "cash": 7.24,
+            "burn": 3.03,
+            "revenue": 1.59,
+            "valuation": 72,
+            "financed": 0
+          },
+          {
+            "q": 3,
+            "cash": 4.69,
+            "burn": 2.55,
+            "revenue": 1.76,
+            "valuation": 72,
+            "financed": 0
+          },
+          {
+            "q": 4,
+            "cash": 1.95,
+            "burn": 2.74,
+            "revenue": 1.8,
+            "valuation": 72,
+            "financed": 0
+          },
+          {
+            "q": 5,
+            "cash": 16.52,
+            "burn": 3.4,
+            "revenue": 2.13,
+            "valuation": 90.49,
+            "financed": 16.52
+          }
+        ]
+      }
+    ],
+    "reports": [
+      {
+        "id": "aster",
+        "q": 5,
+        "kind": "transaction",
+        "quality": 90.59,
+        "price": 133.19,
+        "leverage": 0.5,
+        "fcf": 37.99
+      }
+    ]
+  }
+}

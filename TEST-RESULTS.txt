@@ -1,0 +1,8 @@
+FSIM 1.0.0 — standalone release
+
+Final engine regression: 18/18 test files passed. See docs/REGRESSION-v1.0.txt.
+Long-career stress matrix: 81 careers, 4,320 settled quarters, 27 departments, 0 issues.
+Final Chromium UI careers: 7/7 completed (84 quarters), all passed recruitment and Q6 resume, chapter end, profile and collection, bilingual 390px width checks. No captured page errors.
+Storage failure/recovery: PASS with injected QuotaExceededError and corrupted slot, legacy PE import and invalid import protection.
+Limitations: actual DOM + simulated storage, not native browser-origin persistence or deployed GitHub Pages. No remote changes.
+Reproduction and details: docs/QA-v1.0.md.

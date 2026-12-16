@@ -1,0 +1,29 @@
+from playwright.sync_api import sync_playwright
+from pathlib import Path
+import os
+ROOT=Path(__file__).resolve().parents[1]
+with sync_playwright() as p:
+ b=p.chromium.launch(executable_path=os.environ.get('CHROMIUM_PATH','/usr/bin/chromium'),args=['--no-sandbox','--disable-dev-shm-usage'],headless=True)
+ page=b.new_page(viewport={'width':1440,'height':1000});errors=[];page.on('pageerror',lambda e:errors.append(str(e)));page.on('dialog',lambda d:d.accept());native=False
+ try:
+  page.goto((ROOT/'index.html').as_uri(),timeout=3000)
+  native=page.evaluate("typeof FSIM !== 'undefined' && (()=>{try{localStorage.setItem('probe','1');return localStorage.getItem('probe')==='1'}catch{return false}})()")
+ except Exception:pass
+ if not native:
+  page.close();page=b.new_page(viewport={'width':1440,'height':1000});page.on('pageerror',lambda e:errors.append(str(e)));page.on('dialog',lambda d:d.accept());page.evaluate("Object.defineProperty(window,'localStorage',{value:{data:{},getItem(k){return this.data[k]??null},setItem(k,v){this.data[k]=String(v)}}})");page.set_content((ROOT/'index.html').read_text(),wait_until='domcontentloaded')
+ page.set_default_timeout(5000);select=lambda id,value:page.locator('#'+id).select_option(value);click=lambda action:page.locator('[data-action='+action+']').first.click();key='fsim-living-wall-street-v1';read=lambda:page.evaluate(f'JSON.parse(localStorage.getItem("{key}"))')
+ select('bg','emba');assert page.locator('[data-action=start]').is_disabled();select('prior','meridian');select('priorDept','ma');select('years','7');assert page.locator('[data-action=start]').is_enabled();select('bg','dba');select('years','5');assert page.locator('[data-action=start]').is_disabled();select('master','mba');assert page.locator('[data-action=start]').is_enabled();page.screenshot(path='/mnt/data/fsim-v08-education-start.png',full_page=True)
+ # Real UI starts a VC recruitment with its two venture firms, not PE buyout advisers.
+ select('bg','college');select('route','pe');select('department','vc');assert page.locator('#firm option').count()==2;select('firm','horizonvc');select('prior','horizonvc');select('priorDept','vc');select('years','2');click('autoTalents');click('start');assert page.locator('.firm-choice').count()==2;click('submitApplications');page.locator('[data-action=answerInterview]').nth(1).click();page.locator('[data-action=answerInterview]').nth(3).click();click('submitInterview');click('acceptEntry');assert read()['department']['id']=='vc';assert read()['mandate']==0
+ page.get_by_role('button',name='公司与证券',exact=True).click();assert page.get_by_text('非上市创业公司',exact=True).is_visible();assert page.get_by_text('Orbit Robotics',exact=True).is_visible();click('companyResearch');assert len(read()['companies']['reports'])==1;assert page.evaluate('FSIM.inspectSave(JSON.parse(localStorage.getItem("fsim-living-wall-street-v1")))');page.screenshot(path='/mnt/data/fsim-v08-issuers.png',full_page=True)
+ # Controlled eligibility scenario: legitimate engine state after four career quarters, used to exercise UI approval path.
+ page.evaluate("""()=>{let s=FSIM.newGame({seed:9,bg:'college',school:'lakeside',undergrad:'metropolitan',route:'ib',firm:'meridian',department:'ma',horizon:40,profile:{major:'finance',prior:'meridian',priorDept:'ma',years:2,talents:{valuation:2,communication:2}}});for(let i=0;i<4;i++)FSIM.quickQuarter(s);s.trust=100;s.performance=20;localStorage.setItem('fsim-living-wall-street-v1',JSON.stringify(s));}""");page.get_by_role('button',name='主菜单',exact=True).click(); # menu saves current state, replace controlled fixture after menu
+ page.evaluate("""()=>{let s=FSIM.newGame({seed:9,bg:'college',school:'lakeside',undergrad:'metropolitan',route:'ib',firm:'meridian',department:'ma',horizon:40,profile:{major:'finance',prior:'meridian',priorDept:'ma',years:2,talents:{valuation:2,communication:2}}});for(let i=0;i<4;i++)FSIM.quickQuarter(s);s.trust=100;s.performance=20;localStorage.setItem('fsim-living-wall-street-v1',JSON.stringify(s));}""");page.get_by_role('button',name='English',exact=True).click();page.get_by_role('button',name='中文',exact=True).click();click('resume');page.get_by_role('button',name='在职深造',exact=True).click();page.locator('select[data-edu-school=mba]').select_option('harbor');assert page.locator('[data-action=requestEducation]').first.is_enabled();page.screenshot(path='/mnt/data/fsim-v08-education.png',full_page=True);click('requestEducation');assert read()['education']['pending']['id']=='mba'
+ # Deterministic engine path selected by this fixture; direct manual quarter settlement.
+ page.get_by_role('button',name='总览',exact=True).click();page.locator('details.manual > summary').click();click('advance');assert read()['education']['offer']['id']=='mba';page.get_by_role('button',name='在职深造',exact=True).click();click('acceptEducation');assert read()['education']['active']['id']=='mba';assert read()['ap']<=6
+ page.get_by_role('button',name='总览',exact=True).click();
+ for i in range(8):click('quickQuarter')
+ assert read()['education']['completed'][0]['id']=='mba';page.get_by_role('button',name='个人履历',exact=True).click();assert page.get_by_text('MBA · 工商管理硕士',exact=True).is_visible();assert page.get_by_text('在职取得 · 第13季度',exact=True).is_visible();page.screenshot(path='/mnt/data/fsim-v08-education-cv.png',full_page=True)
+ page.get_by_role('button',name='English',exact=True).click();page.get_by_role('button',name='Executive education',exact=True).click();assert page.get_by_role('heading',name='Education history',exact=True).is_visible();assert not errors,errors
+ print('PASS: EMBA/DBA opening requirements, VC recruiting, issuer research, employer study application, approval, enrollment, 8-quarter completion, CV update and language switch; '+('native storage' if native else 'injected storage'))
+ b.close()

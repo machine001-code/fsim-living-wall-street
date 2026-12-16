@@ -20,7 +20,7 @@ From the extracted package directory, with GitHub CLI installed and authenticate
 gh auth status
 git init -b main
 git add .
-git commit -m "Initial FSIM release v0.11.0"
+git commit -m "Initial FSIM release v1.0.0"
 gh repo create machine001-code/fsim-living-wall-street --public --source=. --remote=origin --push
 ```
 
@@ -36,16 +36,23 @@ npm test
 npm run test:labs
 ```
 
-The initial release includes 12 engine test files and historical synthetic save fixtures. `TEST-RESULTS.txt` records the development verification and repository-packaging checks. For an optional browser test, install Python Playwright in a virtual environment and use Chromium:
+The 1.0 release includes 18 engine test files and historical synthetic save fixtures. `TEST-RESULTS.txt` records the development verification and repository-packaging checks. For an optional browser test, install Python Playwright in a virtual environment and use Chromium:
 
 ```sh
 python -m pip install playwright
 python -m playwright install chromium
-python tests/labs-browser.test.py
+python tests/release-v1-browser.py alpha
+python tests/release-v1-browser.py buyout
+python tests/release-storage-browser.py
+# Other UI roles: multi, ma, vc, strategy, audit
 ```
 
-Set `CHROMIUM_PATH` if using an existing Chromium binary, or omit it to use Playwright-managed Chromium in the current lab test. Test screenshots default to `artifacts/`, which is ignored by Git. The laboratory browser test uses injected storage rather than native browser storage. Historical browser tests are preserved for reference; they may use earlier UI selectors and need adaptation. Confirm native storage and Pages behavior manually after deployment.
+The current release browser tests use `/usr/bin/chromium`; adapt that executable path for your environment. Test screenshots default to `qa-output/`, which is ignored by Git. The laboratory browser test uses injected storage rather than native browser storage. Historical browser tests are preserved for reference; they may use earlier UI selectors and need adaptation. Confirm native storage and Pages behavior manually after deployment.
 
 ## Development practice
 
 Keep the standalone build and modular source synchronized. When adding a model, test permission guards, AP/cost accounting, deterministic replay and save migration. Export old saves before upgrading. Use a topic branch for future major changes. This initial repository uses branch-based Pages instead of a custom deployment workflow.
+
+## Final online acceptance (not yet performed)
+
+Run the standalone build in an ordinary browser on a stable origin. Confirm that native localStorage survives a full reload, browser close/reopen, language change, slot switch and a partially answered recruiting interview. Export from each slot and import on the Pages origin. Verify all links and the printable CV. The simulated-storage failure tests do not substitute for these checks.

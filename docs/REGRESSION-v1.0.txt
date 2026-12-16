@@ -1,0 +1,159 @@
+
+> fsim-living-wall-street@1.0.0 test
+> node --test --test-concurrency=2 tests/*.test.js
+
+TAP version 13
+# PASS: 14 concentrations, 102 school/program combinations, eligibility, locked tuition, AP/stress/health counterfactual, completed curriculum, persistence, invalid track rejection.
+# Subtest: tests/concentrations.test.js
+ok 1 - tests/concentrations.test.js
+  ---
+  duration_ms: 246.25187
+  type: 'test'
+  ...
+# PASS: 27 departments, 324 quarterly settlements, actual department recruitment, task scope/AP, authority, education realism, same-role seniority, internal transfer, save integrity.
+# Subtest: tests/department.test.js
+ok 2 - tests/department.test.js
+  ---
+  duration_ms: 2616.450151
+  type: 'test'
+  ...
+# PASS: 12 business cases (all reached and succeeded), four economic policies, scope and specialist work, budget authority, pending save, employer change, real v0.5 migration, deterministic case resolution, 480 decision-heavy quarters.
+# Subtest: tests/desk.test.js
+ok 3 - tests/desk.test.js
+  ---
+  duration_ms: 7947.422419
+  type: 'test'
+  ...
+# PASS: 3 complete sponsored degrees, 49 education-related quarters, budget/prerequisite, approval, AP, tuition, firm costs, withdrawal, CV data, 6 new employer pipelines, issuer/startup data, actual v0.7 migration.
+# Subtest: tests/education.test.js
+ok 4 - tests/education.test.js
+  ---
+  duration_ms: 1000.705223
+  type: 'test'
+  ...
+# PASS: 10 engagement types, both decisions across seeds, 96 settlements, numeric/decision review, AP and capacity, frozen facts, save validation, role authority, model grace period and lifecycle.
+# Subtest: tests/engagements.test.js
+ok 5 - tests/engagements.test.js
+  ---
+  duration_ms: 2423.154062
+  type: 'test'
+  ...
+# am 40 quarters, completed 20 rank 1 savings 767.09
+# quant 40 quarters, completed 20 rank 2 savings 1726.43
+# ib 40 quarters, completed 20 rank 2 savings 1515.79
+# pe 40 quarters, completed 35 rank 2 savings 1252.41
+# School / degree matrix, four career simulations, deterministic replay and basic actions: PASS
+# Subtest: tests/engine.test.js
+ok 6 - tests/engine.test.js
+  ---
+  duration_ms: 2807.150674
+  type: 'test'
+  ...
+# PASS: eight academic/work calendar paths, 2020 graduation, executive overlap, separate domains and techniques, contextual risk/locked project choice, limited polishing, stage evidence, specialist interviews and firm fit, 0.9 migration.
+# Subtest: tests/growth.test.js
+ok 7 - tests/growth.test.js
+  ---
+  duration_ms: 595.974819
+  type: 'test'
+  ...
+# PASS: frozen training/holdout and cost stress; validation failures cannot deploy; forward returns affect alpha; bond pricing/DV01 and four-quarter holding return; transaction fees, funded issuer-linked investments; distinct growth/infra/VC models; permissions, AP, migration, tamper checks and performance review.
+# Subtest: tests/labs.test.js
+ok 8 - tests/labs.test.js
+  ---
+  duration_ms: 746.164242
+  type: 'test'
+  ...
+# PASS: specialist cross-sector hiring, interview rejection, salary negotiation and payroll, voluntary career gaps and re-entry, actual experience, risk notice and separation, four-quarter management mandate success/miss, locked budget, legacy migration and tamper rejection.
+# Subtest: tests/mobility.test.js
+ok 9 - tests/mobility.test.js
+  ---
+  duration_ms: 421.262728
+  type: 'test'
+  ...
+# PASS: 144 full auto-plan careers (3456 quarters), four deterministic replays, preview immutability, AP budget, goal / checkpoint, extensions, legacy save migration, mixed manual play and fast-forward offer stop.
+# Subtest: tests/planning.test.js
+ok 10 - tests/planning.test.js
+  ---
+  duration_ms: 41703.943775
+  type: 'test'
+  ...
+# PE stalled-save recovery {"rank":2,"q":32,"cash":221.27,"exits":5,"newNoCapital":0}
+# VC lifecycle events: {"invest":134,"follow":6,"dilution":156,"exit":130,"call":24,"writeoff":4,"distribution":72}
+# VC results: [{"seed":1,"rank":3,"nav":6.388,"cash":6.388,"tvpi":1.155,"dpi":1.012,"positions":0},{"seed":7,"rank":3,"nav":15.568,"cash":15.568,"tvpi":2.184,"dpi":1.835,"positions":0},{"seed":11,"rank":3,"nav":10.662,"cash":10.662,"tvpi":1.037,"dpi":0.798,"positions":0},{"seed":19,"rank":3,"nav":8.637,"cash":8.637,"tvpi":1.407,"dpi":1.214,"positions":0},{"seed":29,"rank":3,"nav":9.281,"cash":9.281,"tvpi":0.865,"dpi":0.657,"positions":0},{"seed":42,"rank":3,"nav":5.385,"cash":5.385,"tvpi":1.043,"dpi":0.922,"positions":0},{"seed":71,"rank":3,"nav":18.228,"cash":18.228,"tvpi":1.484,"dpi":1.076,"positions":0},{"seed":88,"rank":3,"nav":10.717,"cash":10.717,"tvpi":1.641,"dpi":1.4,"positions":0},{"seed":108,"rank":3,"nav":18.523,"cash":18.523,"tvpi":1.322,"dpi":0.907,"positions":0},{"seed":123,"rank":3,"nav":9.516,"cash":9.516,"tvpi":1.506,"dpi":1.293,"positions":0},{"seed":222,"rank":3,"nav":8.413,"cash":8.413,"tvpi":1.382,"dpi":1.194,"positions":0},{"seed":717,"rank":3,"nav":21.697,"cash":21.697,"tvpi":1.904,"dpi":1.418,"positions":0}]
+# PASS: legacy PE recovery, junior approval permissions, capital call, VC separate ledger / ownership / follow-on / dilution / writeoff / exit / distribution, migration and handover, tamper rejection.
+# Subtest: tests/private-funds.test.js
+ok 11 - tests/private-funds.test.js
+  ---
+  duration_ms: 7900.813192
+  type: 'test'
+  ...
+# PASS: issuer DCF and 4-quarter view, equity authority and returns/turnover, current-employer evidence, staffing, actual costs, auto-delegation, Director promotion, 0.8 migration, 360 mixed specialist quarters (164 staffed).
+# Subtest: tests/professional.test.js
+ok 12 - tests/professional.test.js
+  ---
+  duration_ms: 4695.652023
+  type: 'test'
+  ...
+# PASS: 320 school/degree/route profiles; 480 full-career quarters with background preservation; budget, fit, entry rank, legacy migration and tamper checks.
+# Subtest: tests/profile.test.js
+ok 13 - tests/profile.test.js
+  ---
+  duration_ms: 4413.815451
+  type: 'test'
+  ...
+# PASS: 16 original employer pipelines, shared and cross-track interviews, screening / rejection / retry, offer acceptance and persistence, knowledge prerequisites, AP, project bonus and legacy migration.
+# Subtest: tests/recruiting.test.js
+ok 14 - tests/recruiting.test.js
+  ---
+  duration_ms: 371.778457
+  type: 'test'
+  ...
+# Competitive entry: 252 interviews; 183 offers; 69 declines.
+# Fatigue high / low 40.92 17.72 health 82.81 92.56
+# Client lifecycle 1 7 1.24
+# Fund term: {
+#   raised: 2,
+#   closed: 1,
+#   created: 1,
+#   terminal: 10,
+#   carry: 0,
+#   termRecords: [ { q: 40, irr: 3.77, carry: 0, tvpi: 1.383 } ]
+# }
+# PASS: competition / numeric case, fatigue, client billing and handover, startup entries and exits, fund wind-down and successor, GP carry ledger and achievements.
+# Controlled positive carry reconciliation { carry: 6.8215, distribution: 243.1785, preferredRemaining: 215.8925 }
+# Subtest: tests/release-readiness.test.js
+ok 15 - tests/release-readiness.test.js
+  ---
+  duration_ms: 3405.325797
+  type: 'test'
+  ...
+# PASS deterministic recruiting resume at select / interview / offer / retry, corrupt checkpoint rejection.
+# Subtest: tests/release-v1.test.js
+ok 16 - tests/release-v1.test.js
+  ---
+  duration_ms: 152.809078
+  type: 'test'
+  ...
+# PASS: real earned startup eligibility, independent owner and client accounting, profitable/unprofitable advisory, insolvency, closure and re-entry, fund pitch and allocation, transaction costs, client redemption, expert role and authority, 80-quarter career, old-save migration and tamper rejection.
+# Subtest: tests/venture.test.js
+ok 17 - tests/venture.test.js
+  ---
+  duration_ms: 3584.363681
+  type: 'test'
+  ...
+# PASS: 110 unique NPCs, deterministic world, manager/coaching/referrals, collaboration AP and credit, transfer handling, promotion threshold, employer switch, actual v0.4 migration, invalid save guards, 12 full world careers (480 quarters; 981 NPC promotions, 1615 transfers).
+# Subtest: tests/world.test.js
+ok 18 - tests/world.test.js
+  ---
+  duration_ms: 4937.360098
+  type: 'test'
+  ...
+1..18
+# tests 18
+# suites 0
+# pass 18
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 50998.797038

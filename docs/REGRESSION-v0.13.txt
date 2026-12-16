@@ -1,0 +1,116 @@
+
+> fsim-living-wall-street@0.13.0 test
+> node --test --test-concurrency=2 tests/*.test.js
+
+TAP version 13
+# PASS: 14 concentrations, 102 school/program combinations, eligibility, locked tuition, AP/stress/health counterfactual, completed curriculum, persistence, invalid track rejection.
+# Subtest: tests/concentrations.test.js
+ok 1 - tests/concentrations.test.js
+  ---
+  duration_ms: 246.035989
+  type: 'test'
+  ...
+# PASS: 27 departments, 324 quarterly settlements, actual department recruitment, task scope/AP, authority, education realism, same-role seniority, internal transfer, save integrity.
+# Subtest: tests/department.test.js
+ok 2 - tests/department.test.js
+  ---
+  duration_ms: 1789.45462
+  type: 'test'
+  ...
+# PASS: 12 business cases (all reached and succeeded), four economic policies, scope and specialist work, budget authority, pending save, employer change, real v0.5 migration, deterministic case resolution, 480 decision-heavy quarters.
+# Subtest: tests/desk.test.js
+ok 3 - tests/desk.test.js
+  ---
+  duration_ms: 3681.363647
+  type: 'test'
+  ...
+# PASS: 3 complete sponsored degrees, 49 education-related quarters, budget/prerequisite, approval, AP, tuition, firm costs, withdrawal, CV data, 6 new employer pipelines, issuer/startup data, actual v0.7 migration.
+# Subtest: tests/education.test.js
+ok 4 - tests/education.test.js
+  ---
+  duration_ms: 356.299393
+  type: 'test'
+  ...
+# am 40 quarters, completed 20 rank 1 savings 767.09
+# quant 40 quarters, completed 20 rank 2 savings 1702.15
+# ib 40 quarters, completed 20 rank 2 savings 1515.79
+# pe 40 quarters, completed 35 rank 2 savings 1252.41
+# School / degree matrix, four career simulations, deterministic replay and basic actions: PASS
+# Subtest: tests/engine.test.js
+ok 5 - tests/engine.test.js
+  ---
+  duration_ms: 1146.344922
+  type: 'test'
+  ...
+# PASS: eight academic/work calendar paths, 2020 graduation, executive overlap, separate domains and techniques, contextual risk/locked project choice, limited polishing, stage evidence, specialist interviews and firm fit, 0.9 migration.
+# Subtest: tests/growth.test.js
+ok 6 - tests/growth.test.js
+  ---
+  duration_ms: 151.642026
+  type: 'test'
+  ...
+# PASS: frozen training/holdout and cost stress; validation failures cannot deploy; forward returns affect alpha; bond pricing/DV01 and four-quarter holding return; transaction fees, funded issuer-linked investments; distinct growth/infra/VC models; permissions, AP, migration, tamper checks and performance review.
+# Subtest: tests/labs.test.js
+ok 7 - tests/labs.test.js
+  ---
+  duration_ms: 183.689061
+  type: 'test'
+  ...
+# PASS: specialist cross-sector hiring, interview rejection, salary negotiation and payroll, voluntary career gaps and re-entry, actual experience, risk notice and separation, four-quarter management mandate success/miss, locked budget, legacy migration and tamper rejection.
+# Subtest: tests/mobility.test.js
+ok 8 - tests/mobility.test.js
+  ---
+  duration_ms: 237.248446
+  type: 'test'
+  ...
+# PASS: 144 full auto-plan careers (3456 quarters), four deterministic replays, preview immutability, AP budget, goal / checkpoint, extensions, legacy save migration, mixed manual play and fast-forward offer stop.
+# Subtest: tests/planning.test.js
+ok 9 - tests/planning.test.js
+  ---
+  duration_ms: 25790.671456
+  type: 'test'
+  ...
+# PASS: issuer DCF and 4-quarter view, equity authority and returns/turnover, current-employer evidence, staffing, actual costs, auto-delegation, Director promotion, 0.8 migration, 360 mixed specialist quarters (176 staffed).
+# Subtest: tests/professional.test.js
+ok 10 - tests/professional.test.js
+  ---
+  duration_ms: 2709.411044
+  type: 'test'
+  ...
+# PASS: 320 school/degree/route profiles; 480 full-career quarters with background preservation; budget, fit, entry rank, legacy migration and tamper checks.
+# Subtest: tests/profile.test.js
+ok 11 - tests/profile.test.js
+  ---
+  duration_ms: 2022.033065
+  type: 'test'
+  ...
+# PASS: 16 original employer pipelines, shared and cross-track interviews, screening / rejection / retry, offer acceptance and persistence, knowledge prerequisites, AP, project bonus and legacy migration.
+# Subtest: tests/recruiting.test.js
+ok 12 - tests/recruiting.test.js
+  ---
+  duration_ms: 169.505882
+  type: 'test'
+  ...
+# PASS: real earned startup eligibility, independent owner and client accounting, profitable/unprofitable advisory, insolvency, closure and re-entry, fund pitch and allocation, transaction costs, client redemption, expert role and authority, 80-quarter career, old-save migration and tamper rejection.
+# Subtest: tests/venture.test.js
+ok 13 - tests/venture.test.js
+  ---
+  duration_ms: 1090.459624
+  type: 'test'
+  ...
+# PASS: 110 unique NPCs, deterministic world, manager/coaching/referrals, collaboration AP and credit, transfer handling, promotion threshold, employer switch, actual v0.4 migration, invalid save guards, 12 full world careers (480 quarters; 992 NPC promotions, 1611 transfers).
+# Subtest: tests/world.test.js
+ok 14 - tests/world.test.js
+  ---
+  duration_ms: 3441.38584
+  type: 'test'
+  ...
+1..14
+# tests 14
+# suites 0
+# pass 14
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 29677.165811
