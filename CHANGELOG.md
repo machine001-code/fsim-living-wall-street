@@ -1,4 +1,32 @@
+## 1.0 — Interactive Academy / 互动实战训练营
+
+- Add three real-engine guided role tracks and seven stages, optional hints, interview retry, independent case review and replay, technique practice, plan preview, provisional rating, final knowledge checks and local completion records. / 新增三条真实引擎七阶段互动路线、导师提示、面试重试、案例复核与重做、技术练习、计划预览、评分预览及知识检查。
+- Save deterministic training action logs separately, with validated JSON import/export and in-tab quota recovery. Career/Quest slots, awards and leaderboard are untouched. / 独立保存动作记录，支持经校验的JSON备份及本页暂存，不影响正式生涯、任务、成就或排行榜。
+- Keep the ten-chapter reference tutorial, all 104 career achievements, 20 quests, five medals, scoring and opening requirements. / 保留10章手册、104项职业成就、20项任务、5项奖章、评分及开局规则。
+
+## 1.0 — Internet Culture collection
+
+- Preserve all 64 existing career achievement IDs; add 40 bilingual internet-culture achievements (104 career achievements + 5 independent quest medals).
+- Add four designed rarity tiers, seven hidden achievements, emoji icons, category/status/rarity filters and 24-card pagination. Hidden criteria and titles remain concealed until the career award is earned.
+- Use settled case records, frozen validation outcomes, explicit fund/client events and consecutive-quarter evidence. No financial engine, recruitment rules or Quest difficulty changes.
+- 保留64项原有职业成就，新增40项互联网梗成就；四档稀有度、7项隐藏成就、表情徽章和分页筛选。金融引擎及开局三年工龄/MBA政策不变。
+
 # Changelog / 版本记录
+
+## 1.0 — Opening eligibility and language consistency / 开局资格与语言统一
+
+- Cap all prior full-time jobs at three years, including pre-doctoral research; require exactly three years for opening MBA and prior MBA before a PhD. EMBA and DBA remain in-career only. / 所有上一份全职工作最多三年，开局 MBA 必须恰好三年；EMBA、DBA 仅在职开放。
+- Keep historical accepted careers intact; reject incompatible unfinished recruiting checkpoints. / 保留旧生涯，拒绝不符合新规则的未完成招聘进度。
+- Localize fictional institutions, issuers and selected interface terms at display time; preserve identifiers and financial abbreviations. / 按当前语言显示虚构机构、院校、发行人及常用界面术语，不修改存档 ID。
+
+
+## 1.0 — Learning, achievements and standalone quests / 教程、成就与独立任务
+
+- Add a ten-chapter bilingual learning centre, read progress, contextual shortcuts and beginner quest entry. / 新增10章双语教程、阅读进度、页面跳转和入门任务入口。
+- Add 32 evidence-based career achievements and five separate challenge medals, with visible criteria, filters, and cross-career storage. Retain previously recorded legacy IDs. / 新增32项职业成就及5项独立任务奖章，展示条件、筛选和跨周目收藏，保留历史成就。
+- Twenty standalone quest templates in four categories and three difficulties; fixed deadlines, valid preset profiles, objective tracking, random draw, three independent saves, separate import/export, completion archive and expiry. / 20种独立任务、四类三档，预设合规履历、固定期限、目标判定、随机抽签、三个独立槽及备份收藏。
+- Preserve the simulation engine, role scope and regular career save schema. New mode records use a separate namespace. / 原有引擎、27岗位权限及正式生涯存档格式保持不变。
+- Add quest and achievement regression tests, simulated-storage browser acceptance and bilingual documentation. Native-origin deployment acceptance remains open. / 新增专项回归、模拟存储浏览器验收及双语文档。实际部署验收仍待进行。
 
 ## 1.0 — Public release package
 
@@ -111,3 +139,13 @@ Packages the existing 0.11 development preview without changing gameplay rules. 
 | 0.1 | Initial playable financial career prototype. |
 
 Detailed historical notes are preserved in `docs/`. Previous development versions are not reconstructed as separate Git commits.
+
+
+### Meme achievements / 华尔街梗成就
+64 career achievements (32 original + 32 bilingual meme achievements), with five separate quest medals. 原有32项成就保留，新增32项双语梗成就，挑战奖章仍独立。
+
+### 1.0 — Career Rating update
+
+- Added bounded six-dimensional career scoring, S+–D grades, bilingual ending titles, score breakdown and preview.
+- Added length-filtered local leaderboard and persistent per-chapter score snapshots; completed legacy saves gain a current rating on resume.
+- Quest, achievement, opening and financial engine rules remain unchanged.

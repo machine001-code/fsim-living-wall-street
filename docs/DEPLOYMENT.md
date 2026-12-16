@@ -78,3 +78,7 @@ For the newly supported recruitment backup and all-role UI checks (injected stor
 python tests/recruitment-backup-browser.py
 python tests/all-roles-browser.py
 ```
+
+### Learning, achievements and quest extension
+
+`src/extras.js` is included in the deterministic standalone build. Run `npm test` for the two added engine-side tests (`quests.test.js`, `extras.test.js`). `python tests/extras-browser.py` exercises the new UI and simulated-storage faults. See `docs/QA-1.0-complete.md` for the exact scope. After deploying to a real origin, independently check that tutorial progress, a partially completed quest and career achievement history survive reload/reopening, and that importing a quest JSON into a different quest slot does not change an existing career. The simulated-storage test is not evidence of this native-origin check.

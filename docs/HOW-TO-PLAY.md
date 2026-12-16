@@ -1,5 +1,20 @@
 # FSIM · Living Wall Street 1.0 | Player guide
 
+New: begin with the [interactive Academy](ACADEMY.md) for a guided first quarter and separate learning progress.
+
+## Opening eligibility
+
+Select the previous job and exactly 3 years before selecting MBA. No previous full-time job may exceed 3 years, including pre-doctoral research. A prior MBA before a PhD follows the same rule. EMBA and DBA are offered only during the career. If prior years are reduced, MBA is cleared. Accepted careers with older entry rules are preserved; incompatible unfinished applications must be recreated.
+
+## Learning centre, achievements and quests
+
+Open **Tutorial** in the header from the home screen, recruitment or any career page. Ten bilingual chapters explain actual game mechanics. Mark a chapter read to save progress; switching language preserves the current chapter. In a career, shortcuts link to authorized pages; a beginner quest is available from the home tutorial.
+
+Open the **Quest lobby** to choose one of twenty challenges, three difficulties and three independent challenge slots. Choose a category or draw a random quest, inspect its target, deadline and guidance, then start. A valid preset new employee enters the chosen department without recruiting. Normal AP, review and finance rules apply. Advance one quarter at a time; role change, long-term education and extensions are disabled. A met objective after at least one settlement completes the run. An unmet deadline or employment interruption ends the challenge. Quest results and medals remain separate from regular careers.
+
+**Achievements** shows 104 career achievements and five standalone quest medals, with criteria, progress and filters. Regular-career achievements unlock during play, not only after chapter end. Quest backups can be imported from the quest lobby or recognized by the normal import screen; the three quest slots do not overlap the three career slots. Deleting a quest save preserves completed results. If storage fails, export the current JSON before closing. Collections and reading progress are local to this browser and do not automatically sync across devices. See [Quests and achievements](QUESTS.md).
+
+
 ## Public release: specialist cases and recruitment backups
 
 The department desk offers a numerical and judgement case for each role. A submitted case uses 2 AP and one of the existing assignment slots, with independent review at quarter end. Two economic archetypes at six scales rotate over twelve quarters; consulting and audit retain their own five categories. Already submitted cases keep their frozen numbers after import. Newly published equity views use exclusive ±5 percentage-point price-return comparison bands. While an internal transfer is pending, new discretionary approvals are restricted.
