@@ -3,6 +3,8 @@
 **Financial Career Simulator — Version 1.0**  
 Build expertise, make financial decisions, and navigate a living professional ecosystem.
 
+https://machine001-code.github.io/fsim-living-wall-street/
+
 [简体中文](README.zh-CN.md) · [Player guide](docs/HOW-TO-PLAY.md) · [Deployment](docs/DEPLOYMENT.md) · [Release QA](docs/QA-1.0-public.md) · [Changelog](CHANGELOG.md)
 
 ![Version](https://img.shields.io/badge/version-1.0-285c50) ![Platform](https://img.shields.io/badge/platform-browser-lightgrey) ![Languages](https://img.shields.io/badge/languages-English%20%7C%20中文-blue)
