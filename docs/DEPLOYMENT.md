@@ -32,11 +32,12 @@ The build uses only Node.js standard library modules:
 
 ```sh
 node build.js
+npm run check:build
 npm test
 npm run test:labs
 ```
 
-The 1.0 release includes 18 engine test files and historical synthetic save fixtures. `TEST-RESULTS.txt` records the development verification and repository-packaging checks. For an optional browser test, install Python Playwright in a virtual environment and use Chromium:
+The consolidated 1.0 release includes 24 engine test files and historical synthetic save fixtures. `TEST-RESULTS.txt` records the development verification and repository-packaging checks. For an optional browser test, install Python Playwright in a virtual environment and use Chromium:
 
 ```sh
 python -m pip install playwright
@@ -53,6 +54,27 @@ The current release browser tests use `/usr/bin/chromium`; adapt that executable
 
 Keep the standalone build and modular source synchronized. When adding a model, test permission guards, AP/cost accounting, deterministic replay and save migration. Export old saves before upgrading. Use a topic branch for future major changes. This initial repository uses branch-based Pages instead of a custom deployment workflow.
 
-## Final online acceptance (not yet performed)
+## Online acceptance (not yet performed)
 
 Run the standalone build in an ordinary browser on a stable origin. Confirm that native localStorage survives a full reload, browser close/reopen, language change, slot switch and a partially answered recruiting interview. Export from each slot and import on the Pages origin. Verify all links and the printable CV. The simulated-storage failure tests do not substitute for these checks.
+
+### Independent native-storage acceptance script
+
+This script is separate from the injected-storage UI suite. It requires an ordinary browser origin and uses a temporary persistent Chromium profile without replacing localStorage.
+
+```sh
+# Terminal 1, from the extracted repository
+python -m http.server 8000
+# Terminal 2, with Python Playwright installed
+FSIM_QA_URL=http://127.0.0.1:8000/ python tests/native-storage-browser.py
+# After Pages deployment, set FSIM_QA_URL to its actual URL.
+```
+
+You may set `CHROMIUM_PATH` to your Chromium executable. The script checks partial interview recovery, refresh, browser close/reopen, JSON export and import, independent slots and language changes. It must succeed on the actual target origin before declaring the hosted site verified. The current environment blocked both file and HTTP browser navigation (`ERR_BLOCKED_BY_ADMINISTRATOR`); this native check has **not** passed here. The page-injection tests do not substitute for it.
+
+For the newly supported recruitment backup and all-role UI checks (injected storage):
+
+```sh
+python tests/recruitment-backup-browser.py
+python tests/all-roles-browser.py
+```

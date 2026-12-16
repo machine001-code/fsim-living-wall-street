@@ -1,4 +1,19 @@
-# FSIM · Living Wall Street 1.0 — Player guide
+# FSIM · Living Wall Street 1.0 | Player guide
+
+## Public release: specialist cases and recruitment backups
+
+The department desk offers a numerical and judgement case for each role. A submitted case uses 2 AP and one of the existing assignment slots, with independent review at quarter end. Two economic archetypes at six scales rotate over twelve quarters; consulting and audit retain their own five categories. Already submitted cases keep their frozen numbers after import. Newly published equity views use exclusive ±5 percentage-point price-return comparison bands. While an internal transfer is pending, new discretionary approvals are restricted.
+
+Use **Export recruitment** from the interview header or the unfinished recruitment panel on the home page. Import that JSON through **Import save**, selecting a slot first. The checkpoint restores the interview choices and does not overwrite an existing career. Export backups before closing or refreshing if storage is unavailable.
+
+## Fixed-income and equity research desk revision
+
+Research analysts have a read-only employer reference sleeve, not a personal trading mandate. Fixed-income reference weights are 10% cash, 55% government bonds and 35% credit. Equity reference weights are 5% cash and 95% equities. The reference return does not create automatic research alpha or subscriptions. In fixed-income research, freeze a corporate-credit thesis (overweight, neutral or underweight relative to a matched government benchmark). The review after four quarters uses coupon-inclusive returns; neutral means relative return within ±0.5 percentage points. Stress tests are separate from forecasts. Old research entries remain archived and prior settlements are unchanged.
+
+
+## Quantitative research in the final release
+
+Choose a project and compare its 36-month development metrics before freezing the 12-month holdout and cost stress. Seven additional research designs are available for manual initiation. Construction, execution assumptions and tested capital capacity change computed synthetic returns. Overlapping previously revealed same-family holdouts require six fresh prospective months after a historical pass. One active version per strategy family; approved replacements wait in the candidate list. Request weight changes, replacement or retirement from the model portfolio. Junior requests cost 1 AP and settle after the current quarter; validated capacity caps effective exposure. Prior reports and settled history are never overwritten. Positions persist across quarters; capital changes reconcile first-boundary turnover and liquidation generates a one-time exit cost. Review the execution ledger. A current drawdown of 8% or three consecutive losing quarters totaling at least a 3% loss triggers risk suspension.
 
 FSIM is a fictional, offline-capable, bilingual financial career simulation. It is not financial, career, admissions, accounting or legal advice. All institutions, data, returns and outcomes are simulated.
 

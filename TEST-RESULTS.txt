@@ -1,8 +1,221 @@
-FSIM 1.0.0 — standalone release
+FSIM 1.0 public release package
 
-Final engine regression: 18/18 test files passed. See docs/REGRESSION-v1.0.txt.
-Long-career stress matrix: 81 careers, 4,320 settled quarters, 27 departments, 0 issues.
-Final Chromium UI careers: 7/7 completed (84 quarters), all passed recruitment and Q6 resume, chapter end, profile and collection, bilingual 390px width checks. No captured page errors.
-Storage failure/recovery: PASS with injected QuotaExceededError and corrupted slot, legacy PE import and invalid import protection.
-Limitations: actual DOM + simulated storage, not native browser-origin persistence or deployed GitHub Pages. No remote changes.
-Reproduction and details: docs/QA-v1.0.md.
+> fsim-living-wall-street@1.0.0 test
+> node --test --test-concurrency=2 tests/*.test.js
+
+TAP version 13
+# PASS: 14 concentrations, 102 school/program combinations, eligibility, locked tuition, AP/stress/health counterfactual, completed curriculum, persistence, invalid track rejection.
+# Subtest: tests/concentrations.test.js
+ok 1 - tests/concentrations.test.js
+  ---
+  duration_ms: 1280.082311
+  type: 'test'
+  ...
+# PASS: 27 departments, 324 quarterly settlements, actual department recruitment, task scope/AP, authority, education realism, same-role seniority, internal transfer, save integrity.
+# Subtest: tests/department.test.js
+ok 2 - tests/department.test.js
+  ---
+  duration_ms: 2082.827873
+  type: 'test'
+  ...
+# PASS: 12 business cases (all reached and succeeded), four economic policies, scope and specialist work, budget authority, pending save, employer change, real v0.5 migration, deterministic case resolution, 480 decision-heavy quarters.
+# Subtest: tests/desk.test.js
+ok 3 - tests/desk.test.js
+  ---
+  duration_ms: 11171.711982
+  type: 'test'
+  ...
+# PASS: 3 complete sponsored degrees, 49 education-related quarters, budget/prerequisite, approval, AP, tuition, firm costs, withdrawal, CV data, 6 new employer pipelines, issuer/startup data, actual v0.7 migration.
+# Subtest: tests/education.test.js
+ok 4 - tests/education.test.js
+  ---
+  duration_ms: 501.334748
+  type: 'test'
+  ...
+# PASS: 10 engagement types, both decisions across seeds, 96 settlements, numeric/decision review, AP and capacity, frozen facts, save validation, role authority, model grace period and lifecycle.
+# Subtest: tests/engagements.test.js
+ok 5 - tests/engagements.test.js
+  ---
+  duration_ms: 1318.352305
+  type: 'test'
+  ...
+# am 40 quarters, completed 20 rank 1 savings 767.09
+# quant 40 quarters, completed 20 rank 2 savings 1726.43
+# ib 40 quarters, completed 20 rank 2 savings 1515.79
+# pe 40 quarters, completed 35 rank 2 savings 1252.41
+# School / degree matrix, four career simulations, deterministic replay and basic actions: PASS
+# Subtest: tests/engine.test.js
+ok 6 - tests/engine.test.js
+  ---
+  duration_ms: 3665.370958
+  type: 'test'
+  ...
+# PASS: release naming, legacy history preservation, deferred zero allocation, real exit cost and no double charge, capital resizing reconciliation, malformed save rejection.
+# Exit cost ($M) 0.01564843 alpha 0.09 control 0.12 resize correction ($M) 0.00238036
+# Subtest: tests/final-release.test.js
+ok 7 - tests/final-release.test.js
+  ---
+  duration_ms: 1203.413519
+  type: 'test'
+  ...
+# PASS: eight academic/work calendar paths, 2020 graduation, executive overlap, separate domains and techniques, contextual risk/locked project choice, limited polishing, stage evidence, specialist interviews and firm fit, 0.9 migration.
+# Subtest: tests/growth.test.js
+ok 8 - tests/growth.test.js
+  ---
+  duration_ms: 1053.915566
+  type: 'test'
+  ...
+# PASS: frozen training/holdout and cost stress; validation failures cannot deploy; forward returns affect alpha; bond pricing/DV01 and four-quarter holding return; transaction fees, funded issuer-linked investments; distinct growth/infra/VC models; permissions, AP, migration, tamper checks and performance review.
+# Subtest: tests/labs.test.js
+ok 9 - tests/labs.test.js
+  ---
+  duration_ms: 399.552677
+  type: 'test'
+  ...
+# PASS: specialist cross-sector hiring, interview rejection, salary negotiation and payroll, voluntary career gaps and re-entry, actual experience, risk notice and separation, four-quarter management mandate success/miss, locked budget, legacy migration and tamper rejection.
+# Subtest: tests/mobility.test.js
+ok 10 - tests/mobility.test.js
+  ---
+  duration_ms: 436.025954
+  type: 'test'
+  ...
+# PASS: 144 full auto-plan careers (3456 quarters), four deterministic replays, preview immutability, AP budget, goal / checkpoint, extensions, legacy save migration, mixed manual play and fast-forward offer stop.
+# Subtest: tests/planning.test.js
+ok 11 - tests/planning.test.js
+  ---
+  duration_ms: 48804.951701
+  type: 'test'
+  ...
+# PE stalled-save recovery {"rank":2,"q":32,"cash":221.27,"exits":5,"newNoCapital":0}
+# VC lifecycle events: {"invest":134,"follow":6,"dilution":156,"exit":130,"call":24,"writeoff":4,"distribution":72}
+# VC results: [{"seed":1,"rank":3,"nav":6.388,"cash":6.388,"tvpi":1.155,"dpi":1.012,"positions":0},{"seed":7,"rank":3,"nav":15.568,"cash":15.568,"tvpi":2.184,"dpi":1.835,"positions":0},{"seed":11,"rank":3,"nav":10.662,"cash":10.662,"tvpi":1.037,"dpi":0.798,"positions":0},{"seed":19,"rank":3,"nav":8.637,"cash":8.637,"tvpi":1.407,"dpi":1.214,"positions":0},{"seed":29,"rank":3,"nav":9.281,"cash":9.281,"tvpi":0.865,"dpi":0.657,"positions":0},{"seed":42,"rank":3,"nav":5.385,"cash":5.385,"tvpi":1.043,"dpi":0.922,"positions":0},{"seed":71,"rank":3,"nav":18.228,"cash":18.228,"tvpi":1.484,"dpi":1.076,"positions":0},{"seed":88,"rank":3,"nav":10.717,"cash":10.717,"tvpi":1.641,"dpi":1.4,"positions":0},{"seed":108,"rank":3,"nav":18.523,"cash":18.523,"tvpi":1.322,"dpi":0.907,"positions":0},{"seed":123,"rank":3,"nav":9.516,"cash":9.516,"tvpi":1.506,"dpi":1.293,"positions":0},{"seed":222,"rank":3,"nav":8.413,"cash":8.413,"tvpi":1.382,"dpi":1.194,"positions":0},{"seed":717,"rank":3,"nav":21.697,"cash":21.697,"tvpi":1.904,"dpi":1.418,"positions":0}]
+# PASS: legacy PE recovery, junior approval permissions, capital call, VC separate ledger / ownership / follow-on / dilution / writeoff / exit / distribution, migration and handover, tamper rejection.
+# Subtest: tests/private-funds.test.js
+ok 12 - tests/private-funds.test.js
+  ---
+  duration_ms: 9804.83026
+  type: 'test'
+  ...
+# PASS: issuer DCF and 4-quarter view, equity authority and returns/turnover, current-employer evidence, staffing, actual costs, auto-delegation, Director promotion, 0.8 migration, 360 mixed specialist quarters (161 staffed).
+# Subtest: tests/professional.test.js
+ok 13 - tests/professional.test.js
+  ---
+  duration_ms: 5442.167159
+  type: 'test'
+  ...
+# PASS: 320 school/degree/route profiles; 480 full-career quarters with background preservation; budget, fit, entry rank, legacy migration and tamper checks.
+# Subtest: tests/profile.test.js
+ok 14 - tests/profile.test.js
+  ---
+  duration_ms: 2505.988186
+  type: 'test'
+  ...
+# PASS deterministic role case rotation, both decision branches, frozen legacy assignments, exclusive equity thesis review and legacy preservation, pending-transfer guard.
+# [["multi",12],["equity",12],["fixed",12],["amrisk",12],["client",12],["fundops",12],["alpha",12],["qtrade",12],["qdev",12],["modelrisk",12],["qdata",12],["qops",12],["ma",12],["ecm",12],["dcm",12],["rx",12],["coverage",12],["ibcontrol",12],["buyout",12],["growth",12],["infra",12],["valuecreation",12],["peir",12],["pecontrol",12],["vc",12]]
+# Subtest: tests/public-release.test.js
+ok 15 - tests/public-release.test.js
+  ---
+  duration_ms: 2708.435282
+  type: 'test'
+  ...
+# PASS: actual MFE 1.0 migration, duplicate and weight guards, deferred budgets, same-market weighted alpha, version replacement, retirement, ten distinct models, capacity/execution, revision, technical recruiting and checkpoint compatibility.
+# Subtest: tests/quant-101.test.js
+ok 16 - tests/quant-101.test.js
+  ---
+  duration_ms: 1127.543122
+  type: 'test'
+  ...
+# Prospective 2020 failed 0.31 0.2
+# Prospective 2023 passed 3.71 1.65
+# PASS: v1.01 migration, persistent positions and same-market reset contrast, overlap, prospective pass/fail and delayed eligibility, tamper guards, risk pause and retirement.
+# Continuous costs vs reset: [ 0.1, 0.35 ] [ 0.09, 0.22 ]
+# Subtest: tests/quant-102.test.js
+ok 17 - tests/quant-102.test.js
+  ---
+  duration_ms: 786.850742
+  type: 'test'
+  ...
+# PASS: 16 original employer pipelines, shared and cross-track interviews, screening / rejection / retry, offer acceptance and persistence, knowledge prerequisites, AP, project bonus and legacy migration.
+# Subtest: tests/recruiting.test.js
+ok 18 - tests/recruiting.test.js
+  ---
+  duration_ms: 379.976652
+  type: 'test'
+  ...
+# Competitive entry: 252 interviews; 183 offers; 69 declines.
+# Fatigue high / low 40.92 17.72 health 82.81 92.56
+# Client lifecycle 1 7 1.24
+# Fund term: {
+#   raised: 2,
+#   closed: 1,
+#   created: 1,
+#   terminal: 10,
+#   carry: 0,
+#   termRecords: [ { q: 40, irr: 3.77, carry: 0, tvpi: 1.383 } ]
+# }
+# PASS: competition / numeric case, fatigue, client billing and handover, startup entries and exits, fund wind-down and successor, GP carry ledger and achievements.
+# Controlled positive carry reconciliation { carry: 6.8215, distribution: 243.1785, preferredRemaining: 215.8925 }
+# Subtest: tests/release-readiness.test.js
+ok 19 - tests/release-readiness.test.js
+  ---
+  duration_ms: 1411.155989
+  type: 'test'
+  ...
+# PASS deterministic recruiting resume at select / interview / offer / retry, corrupt checkpoint rejection.
+# Subtest: tests/release-v1.test.js
+ok 20 - tests/release-v1.test.js
+  ---
+  duration_ms: 99.809404
+  type: 'test'
+  ...
+# PASS: fixed-income/equity research-only scopes, reference returns/no alpha or flows, relative-value evidence and comparator, locked report, maturity review, unauthorized recommendation rejection, corrupted data rejection, real older browser-save migration and extension.
+# Subtest: tests/research-scope.test.js
+ok 21 - tests/research-scope.test.js
+  ---
+  duration_ms: 314.063225
+  type: 'test'
+  ...
+# PASS: 27 individually specified roles; four rank-level permission probes per role, employer capital scope, specialist tool scope, duplicate/invalid AP handling, cross-role/tampered records, correct and unsafe conclusions.
+# Subtest: tests/role-audit.test.js
+ok 22 - tests/role-audit.test.js
+  ---
+  duration_ms: 1013.392561
+  type: 'test'
+  ...
+# PASS: real earned startup eligibility, independent owner and client accounting, profitable/unprofitable advisory, insolvency, closure and re-entry, fund pitch and allocation, transaction costs, client redemption, expert role and authority, 80-quarter career, old-save migration and tamper rejection.
+# Subtest: tests/venture.test.js
+ok 23 - tests/venture.test.js
+  ---
+  duration_ms: 1872.348629
+  type: 'test'
+  ...
+# PASS: 110 unique NPCs, deterministic world, manager/coaching/referrals, collaboration AP and credit, transfer handling, promotion threshold, employer switch, actual v0.4 migration, invalid save guards, 12 full world careers (480 quarters; 977 NPC promotions, 1609 transfers).
+# Subtest: tests/world.test.js
+ok 24 - tests/world.test.js
+  ---
+  duration_ms: 5145.162046
+  type: 'test'
+  ...
+1..24
+# tests 24
+# suites 0
+# pass 24
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 59488.374002
+
+PASS deterministic role case rotation, both decision branches, frozen legacy assignments, exclusive equity thesis review and legacy preservation, pending-transfer guard.
+[["multi",12],["equity",12],["fixed",12],["amrisk",12],["client",12],["fundops",12],["alpha",12],["qtrade",12],["qdev",12],["modelrisk",12],["qdata",12],["qops",12],["ma",12],["ecm",12],["dcm",12],["rx",12],["coverage",12],["ibcontrol",12],["buyout",12],["growth",12],["infra",12],["valuecreation",12],["peir",12],["pecontrol",12],["vc",12]]
+
+PASS: export during quota failure, partial-answer recovery, invalid backup rejection, existing career preservation and independent slot import.
+
+Imported old PE career at Q 20
+Quota failure retains new quarter in memory and export, durable storage remains unchanged.
+Damaged slot raw recovery, other slot unchanged.
+PASS storage write failure, same-tab recovery, durable retry, legacy import, invalid import, raw corrupt-slot export and slot isolation.
+
+MATRIX 81 4320 issues 0
+Native browser origin acceptance: blocked by administrator; not verified.
+Build SHA-256: 4b2dc78eac1c4e896d1110cfd31c8b4a765642e20aed1f2e9f00a26b5063c79a

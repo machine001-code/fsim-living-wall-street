@@ -12,6 +12,7 @@
     "test:labs": "node tests/labs.test.js",
     "test:growth": "node tests/growth.test.js",
     "test:mobility": "node tests/mobility.test.js",
-    "test:venture": "node tests/venture.test.js"
+    "test:venture": "node tests/venture.test.js",
+    "check:build": "node build.js --check"
   }
 }

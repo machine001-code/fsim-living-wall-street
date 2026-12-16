@@ -1,13 +1,52 @@
 # Changelog / 版本记录
 
-## 1.0.0 — Standalone Release / 本地正式版
+## 1.0 — Public release package
 
-- Seven editable starter CVs and a first-year orientation; no bypass of budget, prerequisites or competitive recruitment.
-- Per-slot validated recruiting replay, partial-answer checkpoint restoration, storage write warnings and same-tab recovery, raw corrupt-slot export and replacement safeguards.
-- Actionable fund/client/fatigue priorities and earlier access to quarterly execution; recent-project context diversity.
-- Independent career collection IDs for newly accepted careers; preserved legacy collection keys.
-- Bilingual player guides and reproducible final QA. Native browser origin persistence and live GitHub Pages remain pending.
+- Twelve-quarter deterministic numerical scenario rotation in 25 specialist role cases; preserve previously frozen assignments during import.
+- Exclusive equity-view relative-price-return review bands, with legacy evaluation rules retained.
+- Pending internal transfer prevents new discretionary approval/weight requests while existing applicable equity positions still settle.
+- Independent recruitment JSON backup, restore and slot isolation; recover partial answers after quota failure and clear stale warnings on successful writes.
+- Build consistency command, consolidated bilingual release documentation, native-origin acceptance script (deployment acceptance remains open), and updated regression fixtures.
 
+## 1.0 — Independent 27-role review / 27 岗位独立筛查
+
+- Add 25 specialist calculation-and-judgment cases using existing assignment slots; retain consulting and audit cases.
+- Remove irrelevant capital fields in ten roles; constrain expert authority, transfer-period tools, junior audit pitching, growth equity and PE funding.
+- 27 baseline and 27 revised three-year engine paths, 27 revised three-year browser paths, 22 original regression files plus one new role-scope test. See docs/QA-1.0-27-roles.md.
+- Not a final-version declaration; native storage and deeper job-specific workflows remain open.
+
+## 1.0 — Continuing playtest review / 持续试玩修订
+
+- Separate fixed-income/equity research desks from trading mandates; archive legacy automatically created research-alpha entries without rewriting history.
+- Add frozen corporate-credit relative-value theses, matched-maturity government bond comparison, and a four-quarter review; distinguish research closure from deployment.
+- Clarify research desk UI and CV evidence; verify existing 21 engine test files plus one new research-scope regression. Two three-year browser playthroughs before/after (final UI replay also completed).
+- See docs/QA-1.0-research-review.md. Native persistence and deployment remain unverified. This build is not a final-version declaration.
+
+## 1.0 — Consolidated release / 整合正式发行版
+
+- Includes development builds 1.01 and 1.02 without reverting their features. Final display version 1.0; package version 1.0.0.
+- Add employer-level boundary turnover reconciliation and one-time exit costs; keep prior settlements immutable.
+- Clarify promotion shortfalls and model lifecycle counts; harden malformed-save checks.
+- See docs/QA-1.0-final.md for final acceptance results.
+
+## 1.02 — Research Continuity & Live Risk / 研究连续性与实盘风控
+
+- Persist normalized strategy positions across quarters; correct expired straddle turnover.
+- Detect previously revealed same-family holdout overlap and require six new months of prospective validation.
+- Suspend losing strategies after settlement; retain historical records and enable retirement/replacement. Surface monitoring and risk/validation decisions.
+- 20/20 regression files passed; five-year MFE browser playthrough and separate three-quarter prospective experiment. See docs/QA-v1.02.md.
+
+## 1.01 — Quantitative Research & Strategy Governance / 量化研究与策略治理
+
+- Fix duplicate alpha from repeated models, migrate older strategy books without changing financial or research history, and introduce version replacement, retirement and risk-budget approvals.
+- Add seven research designs with computed synthetic outcomes; extend execution, capacity and portfolio choices.
+- Separate research-only work from deployment, including revision experiments and differentiated business credit.
+- Rotate quant interviews with eight technical concepts and three numeric case templates; correct question count and recruiting-save instructions.
+- Regression: 19/19 test suites. Actual MFE interface playthrough and continuation: 12 + 2 settled quarters, replacement, retirement and curve research. See docs/QA-v1.01.md.
+
+## Earlier 1.0 baseline — Living Wall Street / 原始本地正式版
+
+- Editable career starters, recruiting checkpoints, save-failure protection, navigation and final release acceptance tests. See docs/QA-v1.0.md.
 
 ## 0.16.0 — Competition, Fund Terms & Living Clients / 竞争招聘、基金期限与客户生态
 
